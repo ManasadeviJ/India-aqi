@@ -1,0 +1,11 @@
+india_aqi_pipeline:
+  target: dev
+  outputs:
+    dev:
+      type: databricks
+      catalog: india_aqi
+      schema: gold
+      host: dbc-627cdb39-0314.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/a4987044cc6ec0a4
+      token: "{{ env_var('DBT_DATABRICKS_TOKEN') }}"
+      threads: 4

@@ -1,0 +1,20 @@
+name: "india_aqi_pipeline"
+version: "1.0.0"
+config-version: 2
+
+profile: "india_aqi_pipeline"
+
+model-paths: ["models"]
+seed-paths:  ["seeds"]
+macro-paths: ["macros"]
+test-paths:  ["tests"]
+
+target-path:   "target"
+clean-targets: ["target"]
+
+models:
+  india_aqi_pipeline:
+    gold:
+      +materialized: table
+      +schema: gold
+      +file_format: delta

@@ -1,0 +1,22 @@
+
+    
+    
+    
+    create  table `india_aqi`.`gold`.`who_thresholds` (`pollutant` string ,`who_annual_limit` bigint ,`who_24hr_limit` bigint ,`cpcb_annual_limit` bigint ,`cpcb_24hr_limit` bigint ,`unit` string )
+    
+    using delta
+  
+    
+    
+    
+    
+    
+  ;
+    -- dbt seed --
+    
+          insert overwrite `india_aqi`.`gold`.`who_thresholds` values
+          (%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s)
+      
+
+;
+  

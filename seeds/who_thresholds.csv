@@ -1,0 +1,9 @@
+pollutant,who_annual_limit,who_24hr_limit,cpcb_annual_limit,cpcb_24hr_limit,unit
+PM2.5,5.0,15.0,40.0,60.0,µg/m³
+PM10,15.0,45.0,60.0,100.0,µg/m³
+NO2,10.0,25.0,40.0,80.0,µg/m³
+SO2,40.0,40.0,50.0,80.0,µg/m³
+CO,4.0,4.0,2.0,4.0,mg/m³
+OZONE,60.0,100.0,100.0,180.0,µg/m³
+RSPM,0.0,60.0,60.0,100.0,µg/m³
+SPM,0.0,0.0,200.0,500.0,µg/m³

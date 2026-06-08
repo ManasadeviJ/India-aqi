@@ -1,0 +1,16 @@
+version: 2
+
+# ─────────────────────────────────────────────────────────────
+# This file tells DBT where your silver Delta tables live.
+# "source" = a table DBT reads but did NOT create (PySpark made it).
+# You reference these with {{ source('silver', 'clean_cpcb_archive') }}
+# ─────────────────────────────────────────────────────────────
+
+sources:
+  - name: silver
+    database: india_aqi
+    schema: silver
+    tables:
+      - name: clean_cpcb_archive
+      - name: clean_city_day
+      - name: clean_realtime_stations

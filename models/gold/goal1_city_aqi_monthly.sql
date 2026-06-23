@@ -19,16 +19,16 @@ WITH monthly AS (
         monitoring_era,
         data_source,
 
-        ROUND(AVG(avg_rspm),    2)                      AS avg_rspm,
-        ROUND(AVG(avg_pm2_5),   2)                      AS avg_pm2_5,
-        ROUND(AVG(avg_no2),     2)                      AS avg_no2,
-        ROUND(AVG(aqi_derived), 2)                      AS avg_aqi,
-        ROUND(MAX(aqi_derived), 2)                      AS max_aqi,
+        ROUND({{ safe_avg('avg_rspm') }},   2)         AS avg_rspm,
+        ROUND({{ safe_avg('avg_pm2_5') }},  2)         AS avg_pm2_5,
+        ROUND({{ safe_avg('avg_no2') }},    2)         AS avg_no2,
+        ROUND({{ safe_avg('aqi_derived') }},2)         AS avg_aqi,
+        ROUND(MAX(aqi_derived),             2)         AS max_aqi,
 
-        {{ pct_above_limit('avg_pm2_5', 60) }}          AS pct_days_unhealthy_pm25,
-        {{ pct_above_limit('avg_rspm', 100) }}          AS pct_days_unhealthy_rspm,
+        {{ pct_above_limit('avg_pm2_5', 60) }}         AS pct_days_unhealthy_pm25,
+        {{ pct_above_limit('avg_rspm', 100) }}         AS pct_days_unhealthy_rspm,
 
-        COUNT(*)                                        AS days_with_data
+        COUNT(*)                                       AS days_with_data
 
     FROM {{ ref('fct_pollution_daily') }}
     WHERE city IS NOT NULL
@@ -39,6 +39,7 @@ WITH monthly AS (
         monitoring_era, data_source
 
 ),
+
 
 with_rolling AS (
 

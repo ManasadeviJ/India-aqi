@@ -12184,3 +12184,1710 @@ SHOW TABLE EXTENDED IN `india_aqi`.`silver` LIKE 'clean_realtime_stations|clean_
 [0m17:14:50.658268 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
 [0m17:14:51.918338 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '4d5a72dc-ec17-4e48-8c81-b5c08dc310b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECC5E03190>]}
 [0m17:14:51.981658 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '4d5a72dc-ec17-4e48-8c81-b5c08dc310b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001ECAAC93590>]}
+[0m16:54:54.077450 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C776111D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C776679D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C7866BFD0>]}
+
+
+============================== 16:54:54.270856 | 45839704-8c9d-40db-b8a2-50917642f6fe ==============================
+[0m16:54:54.270856 [info ] [MainThread]: Running with dbt=1.11.6
+[0m16:54:54.274398 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\MANASADEVI J\\Downloads\\clean_india_aqi_dbt\\clean_dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\MANASADEVI J\\Downloads\\clean_india_aqi_dbt\\clean_dbt\\logs'}
+[0m16:54:54.303584 [error] [MainThread]: Encountered an error:
+Parsing Error
+  Env var required but not provided: 'DBT_DATABRICKS_TOKEN'
+[0m16:54:54.330124 [debug] [MainThread]: Command `dbt run` failed at 16:54:54.329099 after 0.74 seconds
+[0m16:54:54.335199 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C7866BCD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C786AD350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C7866AB50>]}
+[0m16:54:54.339789 [debug] [MainThread]: Flushing usage events
+[0m16:54:55.669866 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:55:29.516420 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002779A9C7C10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002779B9CBFD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002779A9C4110>]}
+
+
+============================== 16:55:29.532316 | 7cb0f370-4aeb-464d-aeed-7f91e63ab192 ==============================
+[0m16:55:29.532316 [info ] [MainThread]: Running with dbt=1.11.6
+[0m16:55:29.536361 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\MANASADEVI J\\Downloads\\clean_india_aqi_dbt\\clean_dbt', 'invocation_command': 'dbt run', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\MANASADEVI J\\Downloads\\clean_india_aqi_dbt\\clean_dbt\\logs'}
+[0m16:55:39.254587 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m16:55:39.256598 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m16:55:39.258598 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m16:55:50.852222 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277B846D610>]}
+[0m16:55:51.132444 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027799949550>]}
+[0m16:55:51.135457 [info ] [MainThread]: Registered adapter: databricks=1.11.6
+[0m16:55:53.464218 [warn ] [MainThread]: [[33mWARNING[0m]: Use managed Iceberg tables when table_format is iceberg. When this flag is disabled, UniForm is used instead.
+You may opt into the new behavior sooner by setting `flags.use_managed_iceberg` to `True` in `dbt_project.yml`.
+Visit https://docs.getdbt.com/reference/global-configs/behavior-changes for more information.
+[0m16:55:53.468230 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'BehaviorChangeEvent', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277B851A990>]}
+[0m16:55:53.637236 [debug] [MainThread]: checksum: ec27062d18352e9cfca161c166fcc73d2201661a23a3cf3c89196a27f32cfcb8, vars: {}, profile: , target: , version: 1.11.6
+[0m16:56:00.415706 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m16:56:00.416713 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m16:56:00.418368 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m16:56:00.422387 [warn ] [MainThread]: [[33mWARNING[0m]: Enable concurrent execution of microbatch incremental batches. When enabled, dbt will run microbatch batches in parallel threads instead of sequentially. The microbatch strategy itself requires dbt-core 1.9+; this flag controls whether batches run concurrently.
+You may opt into the new behavior sooner by setting `flags.use_concurrent_microbatch` to `True` in `dbt_project.yml`.
+Visit https://docs.getdbt.com/reference/global-configs/behavior-changes for more information.
+[0m16:56:00.426390 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'BehaviorChangeEvent', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277B98843D0>]}
+[0m16:56:00.607273 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277B98F9050>]}
+[0m16:56:00.896270 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\MANASADEVI J\Downloads\clean_india_aqi_dbt\clean_dbt\target\manifest.json
+[0m16:56:00.961431 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\MANASADEVI J\Downloads\clean_india_aqi_dbt\clean_dbt\target\semantic_manifest.json
+[0m16:56:01.057578 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277B87CBC10>]}
+[0m16:56:01.061112 [info ] [MainThread]: Found 10 models, 1 seed, 3 sources, 736 macros
+[0m16:56:01.063678 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027797422290>]}
+[0m16:56:01.075305 [info ] [MainThread]: 
+[0m16:56:01.078855 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m16:56:01.082393 [info ] [MainThread]: 
+[0m16:56:01.088419 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=master) - Creating connection
+[0m16:56:01.090957 [debug] [MainThread]: Acquiring new databricks connection 'master'
+[0m16:56:01.147344 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=list_india_aqi) - Creating connection
+[0m16:56:01.151912 [debug] [ThreadPool]: Acquiring new databricks connection 'list_india_aqi'
+[0m16:56:01.210003 [debug] [ThreadPool]: Using databricks connection "list_india_aqi"
+[0m16:56:01.212518 [debug] [ThreadPool]: On list_india_aqi: /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "connection_name": "list_india_aqi"} */
+
+    
+
+  SHOW SCHEMAS IN `india_aqi`
+
+
+  
+[0m16:56:01.214534 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:56:02.952695 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f16588-5414-124d-85e4-450574e4c940) - Created
+[0m16:56:19.604376 [debug] [ThreadPool]: SQL status: OK in 18.390 seconds
+[0m16:56:19.645565 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f16588-5414-124d-85e4-450574e4c940, command-id=01f16588-545a-14b1-b279-2384c9873003) - Closing
+[0m16:56:20.096787 [debug] [ThreadPool]: On list_india_aqi: Close
+[0m16:56:20.099306 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f16588-5414-124d-85e4-450574e4c940) - Closing
+[0m16:56:20.447339 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=list_india_aqi_gold) - Creating connection
+[0m16:56:20.449876 [debug] [ThreadPool]: Acquiring new databricks connection 'list_india_aqi_gold'
+[0m16:56:20.450880 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=list_india_aqi_gold_gold) - Creating connection
+[0m16:56:20.466504 [debug] [ThreadPool]: Using databricks connection "list_india_aqi_gold"
+[0m16:56:20.467507 [debug] [ThreadPool]: Acquiring new databricks connection 'list_india_aqi_gold_gold'
+[0m16:56:20.468514 [debug] [ThreadPool]: On list_india_aqi_gold: /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "connection_name": "list_india_aqi_gold"} */
+
+    
+SELECT
+  table_name,
+  if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+  lower(data_source_format) AS file_format,
+  table_owner,
+  if(
+    table_type IN (
+      'EXTERNAL',
+      'MANAGED',
+      'MANAGED_SHALLOW_CLONE',
+      'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+  ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'india_aqi' 
+  AND table_schema = 'gold'
+
+  
+[0m16:56:20.477754 [debug] [ThreadPool]: Using databricks connection "list_india_aqi_gold_gold"
+[0m16:56:20.478759 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:56:20.479326 [debug] [ThreadPool]: On list_india_aqi_gold_gold: /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "connection_name": "list_india_aqi_gold_gold"} */
+
+    
+SELECT
+  table_name,
+  if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+  lower(data_source_format) AS file_format,
+  table_owner,
+  if(
+    table_type IN (
+      'EXTERNAL',
+      'MANAGED',
+      'MANAGED_SHALLOW_CLONE',
+      'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+  ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'india_aqi' 
+  AND table_schema = 'gold_gold'
+
+  
+[0m16:56:20.481759 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:56:21.770805 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f16588-5f5e-1b99-a96e-23a3e1c8c21f) - Created
+[0m16:56:21.775324 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f16588-5f60-140f-82c5-0b30094db93b) - Created
+[0m16:56:27.613505 [debug] [ThreadPool]: SQL status: OK in 7.130 seconds
+[0m16:56:27.643672 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f16588-5f5e-1b99-a96e-23a3e1c8c21f, command-id=01f16588-5f93-1037-ac2c-98e99016cdf8) - Closing
+[0m16:56:27.658949 [debug] [ThreadPool]: On list_india_aqi_gold_gold: Close
+[0m16:56:27.660972 [debug] [ThreadPool]: SQL status: OK in 7.180 seconds
+[0m16:56:27.664533 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f16588-5f5e-1b99-a96e-23a3e1c8c21f) - Closing
+[0m16:56:27.678591 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f16588-5f60-140f-82c5-0b30094db93b, command-id=01f16588-5f93-16c3-92b2-f55a601e5e02) - Closing
+[0m16:56:28.011263 [debug] [ThreadPool]: On list_india_aqi_gold: Close
+[0m16:56:28.024318 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f16588-5f60-140f-82c5-0b30094db93b) - Closing
+[0m16:56:28.362410 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002779B9AE1D0>]}
+[0m16:56:28.391173 [debug] [Thread-3 (]: Began running node model.india_aqi_pipeline.dim_date
+[0m16:56:28.396738 [info ] [Thread-3 (]: 1 of 10 START sql table model gold_gold.dim_date ............................... [RUN]
+[0m16:56:28.401121 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.dim_date) - Creating connection
+[0m16:56:28.404661 [debug] [Thread-3 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.dim_date'
+[0m16:56:28.409176 [debug] [Thread-3 (]: Began compiling node model.india_aqi_pipeline.dim_date
+[0m16:56:28.468609 [debug] [Thread-3 (]: Writing injected SQL for node "model.india_aqi_pipeline.dim_date"
+[0m16:56:28.476756 [debug] [Thread-3 (]: Began executing node model.india_aqi_pipeline.dim_date
+[0m16:56:28.566453 [debug] [Thread-3 (]: MATERIALIZING TABLE
+[0m16:56:28.568969 [warn ] [Thread-3 (]: [[33mWARNING[0m]: Use revamped materializations based on separating create and insert.  This allows more performant column comments, as well as new column features.
+You may opt into the new behavior sooner by setting `flags.use_materialization_v2` to `True` in `dbt_project.yml`.
+Visit https://docs.getdbt.com/reference/global-configs/behavior-changes for more information.
+[0m16:56:28.572513 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'BehaviorChangeEvent', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277B845FFD0>]}
+[0m16:56:28.718388 [debug] [Thread-3 (]: Writing runtime sql for node "model.india_aqi_pipeline.dim_date"
+[0m16:56:28.722421 [debug] [Thread-3 (]: Using databricks connection "model.india_aqi_pipeline.dim_date"
+[0m16:56:28.726443 [debug] [Thread-3 (]: On model.india_aqi_pipeline.dim_date: /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "node_id": "model.india_aqi_pipeline.dim_date"} */
+
+  
+    
+        create or replace table `india_aqi`.`gold_gold`.`dim_date`
+      
+      
+    using delta
+  
+      
+      
+      
+      
+      
+      
+      
+      as
+      -- dim_date.sql
+-- Why this file exists: every goal model needs season (Winter/Summer/Monsoon),
+-- fiscal year, and stubble burning flag by date. Instead of repeating that
+-- CASE WHEN logic in 8 models, we generate it once here and join.
+-- Goal models join to dim_date using full_date
+
+
+
+WITH date_spine AS (
+    SELECT EXPLODE(
+        SEQUENCE(DATE '1987-01-01', DATE '2030-12-31', INTERVAL 1 DAY)
+    ) AS full_date
+)
+
+SELECT
+    full_date,
+    YEAR(full_date)                                     AS year,
+    MONTH(full_date)                                    AS month,
+    DAY(full_date)                                      AS day,
+    QUARTER(full_date)                                  AS quarter,
+    DATE_FORMAT(full_date, 'MMMM')                      AS month_name,
+    DATE_FORMAT(full_date, 'yyyy-MM')                   AS year_month,
+
+    -- India seasons
+    
+    CASE
+        WHEN MONTH(full_date) IN (10, 11, 12, 1, 2) THEN 'Winter'
+        WHEN MONTH(full_date) IN (3, 4, 5)           THEN 'Summer'
+        WHEN MONTH(full_date) IN (6, 7, 8, 9)        THEN 'Monsoon'
+        ELSE 'Unknown'
+    END
+               AS india_season,
+
+    -- India fiscal year: April → March
+    CASE
+        WHEN MONTH(full_date) >= 4
+        THEN CONCAT(YEAR(full_date), '-', YEAR(full_date) + 1)
+        ELSE CONCAT(YEAR(full_date) - 1, '-', YEAR(full_date))
+    END                                                 AS india_fiscal_year,
+
+    -- Monitoring era — what instruments were available
+    CASE
+        WHEN YEAR(full_date) < 2000  THEN 'pre_2000'
+        WHEN YEAR(full_date) < 2010  THEN '2000_2009'
+        WHEN YEAR(full_date) < 2020  THEN '2010_2019'
+        ELSE '2020_present'
+    END                                                 AS monitoring_era,
+
+    -- PM2.5 available reliably only post-2010 in India
+    YEAR(full_date) >= 2010                             AS pm25_era,
+
+    -- Oct–Nov = stubble burning season (Punjab/Haryana crop residue fires)
+    MONTH(full_date) IN (10, 11)                        AS is_stubble_burning_season
+
+FROM date_spine
+  
+[0m16:56:28.728953 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m16:56:30.113485 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f16588-6457-12de-b55c-692a99e552a5) - Created
+[0m16:56:46.308397 [debug] [Thread-3 (]: SQL status: OK in 17.570 seconds
+[0m16:56:46.318215 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f16588-6457-12de-b55c-692a99e552a5, command-id=01f16588-648a-154e-962a-d1141760aaf7) - Closing
+[0m16:56:46.706473 [debug] [Thread-3 (]: Applying tags to relation None
+[0m16:56:46.772340 [debug] [Thread-3 (]: On model.india_aqi_pipeline.dim_date: Close
+[0m16:56:46.775354 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f16588-6457-12de-b55c-692a99e552a5) - Closing
+[0m16:56:47.134574 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277B98CAED0>]}
+[0m16:56:47.146245 [info ] [Thread-3 (]: 1 of 10 OK created sql table model gold_gold.dim_date .......................... [[32mOK[0m in 18.71s]
+[0m16:56:47.155311 [debug] [Thread-3 (]: Finished running node model.india_aqi_pipeline.dim_date
+[0m16:56:47.160862 [debug] [Thread-5 (]: Began running node model.india_aqi_pipeline.fct_pollution_daily
+[0m16:56:47.168677 [info ] [Thread-5 (]: 2 of 10 START sql table model gold_gold.fct_pollution_daily .................... [RUN]
+[0m16:56:47.176409 [debug] [Thread-5 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.fct_pollution_daily) - Creating connection
+[0m16:56:47.183840 [debug] [Thread-5 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.fct_pollution_daily'
+[0m16:56:47.187373 [debug] [Thread-5 (]: Began compiling node model.india_aqi_pipeline.fct_pollution_daily
+[0m16:56:47.250973 [debug] [Thread-5 (]: Writing injected SQL for node "model.india_aqi_pipeline.fct_pollution_daily"
+[0m16:56:47.256501 [debug] [Thread-5 (]: Began executing node model.india_aqi_pipeline.fct_pollution_daily
+[0m16:56:47.266537 [debug] [Thread-5 (]: MATERIALIZING TABLE
+[0m16:56:47.274578 [debug] [Thread-5 (]: Writing runtime sql for node "model.india_aqi_pipeline.fct_pollution_daily"
+[0m16:56:47.281097 [debug] [Thread-5 (]: Using databricks connection "model.india_aqi_pipeline.fct_pollution_daily"
+[0m16:56:47.286619 [debug] [Thread-5 (]: On model.india_aqi_pipeline.fct_pollution_daily: /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "node_id": "model.india_aqi_pipeline.fct_pollution_daily"} */
+
+  
+    
+        create or replace table `india_aqi`.`gold_gold`.`fct_pollution_daily`
+      
+      
+    using delta
+  
+      
+      
+      
+      
+      
+      
+      
+      as
+      -- fct_pollution_daily.sql
+-- Central fact table. One row per city per day.
+-- Reads directly from silver Delta tables via source() — no staging layer.
+-- UNIONs archive (1987-2015) and city_day (2015-2024) into one timeline.
+-- Everything else (goals 1,2,3,5) builds on top of this with ref().
+
+
+
+WITH archive AS (
+
+    -- ── archive: multiple stations per city per day → average them ──
+    SELECT
+        pollution_date,
+        YEAR(pollution_date)                          AS year,
+        MONTH(pollution_date)                         AS month,
+        QUARTER(pollution_date)                       AS quarter,
+        
+    CASE
+        WHEN MONTH(pollution_date) IN (10, 11, 12, 1, 2) THEN 'Winter'
+        WHEN MONTH(pollution_date) IN (3, 4, 5)           THEN 'Summer'
+        WHEN MONTH(pollution_date) IN (6, 7, 8, 9)        THEN 'Monsoon'
+        ELSE 'Unknown'
+    END
+   AS season,
+        city,
+        state,
+        area_type,
+        'archive_1987_2015'                             AS data_source,
+        pm25_monitoring_era,
+
+        ROUND(
+    AVG(CASE WHEN so2 > 0 THEN so2 ELSE NULL END)
+,   2)               AS avg_so2,
+        ROUND(
+    AVG(CASE WHEN no2 > 0 THEN no2 ELSE NULL END)
+,   2)               AS avg_no2,
+        ROUND(
+    AVG(CASE WHEN rspm > 0 THEN rspm ELSE NULL END)
+,  2)               AS avg_rspm,
+        ROUND(
+    AVG(CASE WHEN spm > 0 THEN spm ELSE NULL END)
+,   2)               AS avg_spm,
+        ROUND(
+    AVG(CASE WHEN pm2_5 > 0 THEN pm2_5 ELSE NULL END)
+, 2)               AS avg_pm2_5,
+        NULL                                            AS avg_pm10,
+        NULL                                            AS avg_co,
+        NULL                                            AS avg_o3,
+        NULL                                            AS avg_nh3,
+
+        -- Derive AQI from rspm using CPCB sub-index formula
+        -- (archive has no AQI column — rspm is the best proxy)
+        CASE
+            WHEN AVG(rspm) IS NULL   THEN NULL
+            WHEN AVG(rspm) <= 30     THEN ROUND(AVG(rspm) * 50.0 / 30, 0)
+            WHEN AVG(rspm) <= 60     THEN ROUND(50  + (AVG(rspm) - 30)  * 50.0 / 30,  0)
+            WHEN AVG(rspm) <= 90     THEN ROUND(100 + (AVG(rspm) - 60)  * 100.0 / 30, 0)
+            WHEN AVG(rspm) <= 120    THEN ROUND(200 + (AVG(rspm) - 90)  * 100.0 / 30, 0)
+            WHEN AVG(rspm) <= 250    THEN ROUND(300 + (AVG(rspm) - 120) * 100.0 / 130,0)
+            ELSE ROUND(
+                LEAST(
+                    400 + ((AVG(rspm) - 250) * 100.0 / 250),
+                    500
+                ),
+            0)
+        END                                             AS aqi_derived,
+
+        COUNT(*)                                        AS station_count,
+        SUM(CASE WHEN rspm_is_outlier THEN 1 ELSE 0 END) AS outlier_count
+
+    FROM `india_aqi`.`silver`.`clean_cpcb_archive`
+    WHERE NOT (so2 IS NULL AND no2 IS NULL AND rspm IS NULL AND spm IS NULL AND pm2_5 IS NULL)
+    GROUP BY pollution_date, city, state, area_type, pm25_monitoring_era
+
+),
+
+city_day AS (
+
+    -- ── city_day: already one row per city per day ──
+    SELECT
+        pollution_date                                  AS pollution_date,
+        pollution_year                                  AS year,
+        pollution_month                                 AS month,
+        pollution_quarter                               AS quarter,
+        season,
+        city,
+        NULL                                            AS state,
+        NULL                                            AS area_type,
+        'city_day_2015_2024'                            AS data_source,
+        'modern'                                        AS pm25_monitoring_era,
+
+        so2                                             AS avg_so2,
+        no2                                             AS avg_no2,
+        NULL                                            AS avg_rspm,
+        NULL                                            AS avg_spm,
+        pm2_5                                           AS avg_pm2_5,
+        pm10                                            AS avg_pm10,
+        co                                              AS avg_co,
+        o3                                              AS avg_o3,
+        nh3                                             AS avg_nh3,
+        aqi                                             AS aqi_derived,
+
+        1                                               AS station_count,
+        0                                               AS outlier_count
+
+    FROM `india_aqi`.`silver`.`clean_city_day`
+
+),
+
+combined AS (
+    SELECT * FROM archive
+    UNION ALL
+    SELECT * FROM city_day
+)
+
+SELECT
+    c.*,
+
+    -- AQI label from derived numeric AQI
+    
+    CASE
+        WHEN c.aqi_derived IS NULL  THEN 'Unknown'
+        WHEN c.aqi_derived <= 50    THEN 'Good'
+        WHEN c.aqi_derived <= 100   THEN 'Satisfactory'
+        WHEN c.aqi_derived <= 200   THEN 'Moderate'
+        WHEN c.aqi_derived <= 300   THEN 'Poor'
+        WHEN c.aqi_derived <= 400   THEN 'Very Poor'
+        ELSE                             'Severe'
+    END
+                 AS aqi_bucket,
+
+    -- WHO health risk flag — used by Goal 5
+    -- Prefer PM2.5 where available, fall back to rspm
+    CASE
+        WHEN c.avg_pm2_5 IS NOT NULL AND c.avg_pm2_5 > 60  THEN 'Unhealthy'
+        WHEN c.avg_pm2_5 IS NOT NULL AND c.avg_pm2_5 > 15  THEN 'Moderate'
+        WHEN c.avg_pm2_5 IS NOT NULL                        THEN 'Safe'
+        WHEN c.avg_rspm  IS NOT NULL AND c.avg_rspm  > 100  THEN 'Unhealthy'
+        WHEN c.avg_rspm  IS NOT NULL AND c.avg_rspm  > 60   THEN 'Moderate'
+        WHEN c.avg_rspm  IS NOT NULL                        THEN 'Safe'
+        ELSE 'Unknown'
+    END                                                 AS who_health_risk,
+
+    -- Region grouping — used by Goal 2 state comparison
+    CASE
+        WHEN c.state IN ('Delhi','Haryana','Punjab','Uttar Pradesh','Rajasthan',
+                         'Himachal Pradesh','Uttarakhand','Chandigarh')
+             THEN 'North India'
+        WHEN c.state IN ('Maharashtra','Gujarat','Goa')
+             THEN 'West India'
+        WHEN c.state IN ('Tamil Nadu','Karnataka','Kerala',
+                         'Andhra Pradesh','Telangana','Puducherry')
+             THEN 'South India'
+        WHEN c.state IN ('West Bengal','Odisha','Bihar','Jharkhand',
+                         'Chhattisgarh','Assam','Meghalaya','Manipur',
+                         'Mizoram','Nagaland','Tripura','Arunachal Pradesh','Sikkim')
+             THEN 'East/Northeast India'
+        WHEN c.state IN ('Madhya Pradesh')
+             THEN 'Central India'
+        ELSE 'Other'
+    END                                                 AS india_region,
+
+    -- Join dim_date for stubble burning flag and fiscal year
+    d.india_fiscal_year,
+    d.is_stubble_burning_season,
+    d.monitoring_era
+
+FROM combined c
+LEFT JOIN `india_aqi`.`gold_gold`.`dim_date` d ON c.pollution_date = d.full_date
+  
+[0m16:56:47.291134 [debug] [Thread-5 (]: Opening a new connection, currently in state init
+[0m16:56:48.692557 [debug] [Thread-5 (]: Databricks adapter: Connection(session-id=01f16588-6f6e-1ca4-a2b3-d8d02b3c68e7) - Created
+[0m16:56:58.507413 [debug] [Thread-5 (]: SQL status: OK in 11.220 seconds
+[0m16:56:58.534511 [debug] [Thread-5 (]: Databricks adapter: Cursor(session-id=01f16588-6f6e-1ca4-a2b3-d8d02b3c68e7, command-id=01f16588-6fa0-1515-a9d8-bcbf2b40c42f) - Closing
+[0m16:56:58.921556 [debug] [Thread-5 (]: Applying tags to relation None
+[0m16:56:58.927660 [debug] [Thread-5 (]: On model.india_aqi_pipeline.fct_pollution_daily: Close
+[0m16:56:58.931403 [debug] [Thread-5 (]: Databricks adapter: Connection(session-id=01f16588-6f6e-1ca4-a2b3-d8d02b3c68e7) - Closing
+[0m16:56:59.273704 [debug] [Thread-5 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277B9BB73D0>]}
+[0m16:56:59.277816 [info ] [Thread-5 (]: 2 of 10 OK created sql table model gold_gold.fct_pollution_daily ............... [[32mOK[0m in 12.10s]
+[0m16:56:59.281572 [debug] [Thread-5 (]: Finished running node model.india_aqi_pipeline.fct_pollution_daily
+[0m16:56:59.288800 [debug] [Thread-4 (]: Began running node model.india_aqi_pipeline.goal1_city_aqi_monthly
+[0m16:56:59.305477 [debug] [Thread-3 (]: Began running node model.india_aqi_pipeline.goal1_state_aqi_annual
+[0m16:56:59.307607 [debug] [Thread-6 (]: Began running node model.india_aqi_pipeline.goal2_area_type_comparison
+[0m16:56:59.311203 [debug] [Thread-5 (]: Began running node model.india_aqi_pipeline.goal2_city_pollutant_rank
+[0m16:56:59.308603 [info ] [Thread-4 (]: 3 of 10 START sql table model gold_gold.goal1_city_aqi_monthly ................. [RUN]
+[0m16:56:59.315859 [info ] [Thread-3 (]: 4 of 10 START sql table model gold_gold.goal1_state_aqi_annual ................. [RUN]
+[0m16:56:59.340869 [info ] [Thread-6 (]: 5 of 10 START sql table model gold_gold.goal2_area_type_comparison ............. [RUN]
+[0m16:56:59.355358 [info ] [Thread-5 (]: 6 of 10 START sql table model gold_gold.goal2_city_pollutant_rank .............. [RUN]
+[0m16:56:59.360032 [debug] [Thread-4 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.goal1_city_aqi_monthly) - Creating connection
+[0m16:56:59.376483 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.goal1_state_aqi_annual) - Creating connection
+[0m16:56:59.383915 [debug] [Thread-6 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.goal2_area_type_comparison) - Creating connection
+[0m16:56:59.391362 [debug] [Thread-5 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.goal2_city_pollutant_rank) - Creating connection
+[0m16:56:59.392873 [debug] [Thread-4 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.goal1_city_aqi_monthly'
+[0m16:56:59.397753 [debug] [Thread-3 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.goal1_state_aqi_annual'
+[0m16:56:59.400538 [debug] [Thread-6 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.goal2_area_type_comparison'
+[0m16:56:59.403422 [debug] [Thread-5 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.goal2_city_pollutant_rank'
+[0m16:56:59.407537 [debug] [Thread-4 (]: Began compiling node model.india_aqi_pipeline.goal1_city_aqi_monthly
+[0m16:56:59.409168 [debug] [Thread-3 (]: Began compiling node model.india_aqi_pipeline.goal1_state_aqi_annual
+[0m16:56:59.413834 [debug] [Thread-6 (]: Began compiling node model.india_aqi_pipeline.goal2_area_type_comparison
+[0m16:56:59.416603 [debug] [Thread-5 (]: Began compiling node model.india_aqi_pipeline.goal2_city_pollutant_rank
+[0m16:56:59.451381 [debug] [Thread-4 (]: Writing injected SQL for node "model.india_aqi_pipeline.goal1_city_aqi_monthly"
+[0m16:56:59.476615 [debug] [Thread-3 (]: Writing injected SQL for node "model.india_aqi_pipeline.goal1_state_aqi_annual"
+[0m16:56:59.491570 [debug] [Thread-6 (]: Writing injected SQL for node "model.india_aqi_pipeline.goal2_area_type_comparison"
+[0m16:56:59.507438 [debug] [Thread-5 (]: Writing injected SQL for node "model.india_aqi_pipeline.goal2_city_pollutant_rank"
+[0m16:56:59.512713 [debug] [Thread-4 (]: Began executing node model.india_aqi_pipeline.goal1_city_aqi_monthly
+[0m16:56:59.525743 [debug] [Thread-4 (]: MATERIALIZING TABLE
+[0m16:56:59.528691 [debug] [Thread-3 (]: Began executing node model.india_aqi_pipeline.goal1_state_aqi_annual
+[0m16:56:59.537084 [debug] [Thread-5 (]: Began executing node model.india_aqi_pipeline.goal2_city_pollutant_rank
+[0m16:56:59.540695 [debug] [Thread-6 (]: Began executing node model.india_aqi_pipeline.goal2_area_type_comparison
+[0m16:56:59.549362 [debug] [Thread-4 (]: Writing runtime sql for node "model.india_aqi_pipeline.goal1_city_aqi_monthly"
+[0m16:56:59.561195 [debug] [Thread-3 (]: MATERIALIZING TABLE
+[0m16:56:59.574026 [debug] [Thread-5 (]: MATERIALIZING TABLE
+[0m16:56:59.600369 [debug] [Thread-4 (]: Using databricks connection "model.india_aqi_pipeline.goal1_city_aqi_monthly"
+[0m16:56:59.604121 [debug] [Thread-6 (]: MATERIALIZING TABLE
+[0m16:56:59.614536 [debug] [Thread-5 (]: Writing runtime sql for node "model.india_aqi_pipeline.goal2_city_pollutant_rank"
+[0m16:56:59.618647 [debug] [Thread-3 (]: Writing runtime sql for node "model.india_aqi_pipeline.goal1_state_aqi_annual"
+[0m16:56:59.621392 [debug] [Thread-4 (]: On model.india_aqi_pipeline.goal1_city_aqi_monthly: /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "node_id": "model.india_aqi_pipeline.goal1_city_aqi_monthly"} */
+
+  
+    
+        create or replace table `india_aqi`.`gold_gold`.`goal1_city_aqi_monthly`
+      
+      
+    using delta
+  
+      
+      
+      
+      
+      
+      
+      
+      as
+      -- goal1_city_aqi_monthly.sql
+-- Goal 1: Monthly AQI per city.
+-- Answers: Which month is always worst? How does Delhi's AQI move month by month?
+-- Uses rolling average and same-month-last-year comparison.
+
+
+
+WITH monthly AS (
+
+    SELECT
+        year,
+        month,
+        DATE_TRUNC('month', pollution_date)::DATE     AS month_start_date,
+        season,
+        city,
+        state,
+        india_region,
+        is_stubble_burning_season,
+        monitoring_era,
+        data_source,
+
+        ROUND(AVG(avg_rspm),    2)                      AS avg_rspm,
+        ROUND(AVG(avg_pm2_5),   2)                      AS avg_pm2_5,
+        ROUND(AVG(avg_no2),     2)                      AS avg_no2,
+        ROUND(AVG(aqi_derived), 2)                      AS avg_aqi,
+        ROUND(MAX(aqi_derived), 2)                      AS max_aqi,
+
+        
+    ROUND(
+        100.0 * SUM(CASE WHEN avg_pm2_5 > 60 THEN 1 ELSE 0 END)
+        / NULLIF(COUNT(avg_pm2_5), 0),
+    2)
+          AS pct_days_unhealthy_pm25,
+        
+    ROUND(
+        100.0 * SUM(CASE WHEN avg_rspm > 100 THEN 1 ELSE 0 END)
+        / NULLIF(COUNT(avg_rspm), 0),
+    2)
+          AS pct_days_unhealthy_rspm,
+
+        COUNT(*)                                        AS days_with_data
+
+    FROM `india_aqi`.`gold_gold`.`fct_pollution_daily`
+    WHERE city IS NOT NULL
+      AND data_source = 'archive_1987_2015'
+    GROUP BY
+        year, month, month_start_date, season, city,
+        state, india_region, is_stubble_burning_season,
+        monitoring_era, data_source
+
+),
+
+with_rolling AS (
+
+    SELECT
+        *,
+
+        -- 3-month rolling average to smooth noise
+        ROUND(AVG(avg_rspm) OVER (
+            PARTITION BY city
+            ORDER BY month_start_date
+            ROWS BETWEEN 2 PRECEDING AND CURRENT ROW
+        ), 2)                                           AS rspm_3mo_rolling,
+
+        ROUND(AVG(avg_pm2_5) OVER (
+            PARTITION BY city
+            ORDER BY month_start_date
+            ROWS BETWEEN 2 PRECEDING AND CURRENT ROW
+        ), 2)                                           AS pm25_3mo_rolling,
+
+        -- Same month last year — seasonal comparison
+        LAG(avg_aqi, 12) OVER (
+            PARTITION BY city ORDER BY month_start_date
+        )                                               AS same_month_last_year_aqi
+
+    FROM monthly
+
+)
+
+SELECT
+    *,
+    
+    ROUND(
+        100.0 * (avg_aqi - same_month_last_year_aqi)
+        / NULLIF(same_month_last_year_aqi, 0),
+    2)
+ AS aqi_yoy_same_month_pct
+FROM with_rolling
+ORDER BY city, month_start_date
+  
+[0m16:56:59.635417 [debug] [Thread-6 (]: Writing runtime sql for node "model.india_aqi_pipeline.goal2_area_type_comparison"
+[0m16:56:59.645663 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m16:56:59.650484 [debug] [Thread-3 (]: Using databricks connection "model.india_aqi_pipeline.goal1_state_aqi_annual"
+[0m16:56:59.653721 [debug] [Thread-5 (]: Using databricks connection "model.india_aqi_pipeline.goal2_city_pollutant_rank"
+[0m16:56:59.655740 [debug] [Thread-6 (]: Using databricks connection "model.india_aqi_pipeline.goal2_area_type_comparison"
+[0m16:56:59.657743 [debug] [Thread-3 (]: On model.india_aqi_pipeline.goal1_state_aqi_annual: /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "node_id": "model.india_aqi_pipeline.goal1_state_aqi_annual"} */
+
+  
+    
+        create or replace table `india_aqi`.`gold_gold`.`goal1_state_aqi_annual`
+      
+      
+    using delta
+  
+      
+      
+      
+      
+      
+      
+      
+      as
+      -- goal1_state_aqi_annual.sql
+-- Goal 1: Annual pollution per state with year-over-year change.
+-- Answers: Did India's air get cleaner? Which states improved? Which worsened?
+
+
+
+WITH base AS (
+
+    SELECT
+        year,
+        state,
+        india_region,
+        data_source,
+
+        ROUND(AVG(avg_so2),    2)                       AS avg_so2,
+        ROUND(AVG(avg_no2),    2)                       AS avg_no2,
+        ROUND(AVG(avg_rspm),   2)                       AS avg_rspm,
+        ROUND(AVG(avg_pm2_5),  2)                       AS avg_pm2_5,
+        ROUND(AVG(aqi_derived),2)                       AS avg_aqi,
+
+        
+    ROUND(
+        100.0 * SUM(CASE WHEN avg_rspm > 100 THEN 1 ELSE 0 END)
+        / NULLIF(COUNT(avg_rspm), 0),
+    2)
+         AS pct_days_rspm_above_cpcb,
+        
+    ROUND(
+        100.0 * SUM(CASE WHEN avg_rspm > 45 THEN 1 ELSE 0 END)
+        / NULLIF(COUNT(avg_rspm), 0),
+    2)
+         AS pct_days_rspm_above_who,
+        
+    ROUND(
+        100.0 * SUM(CASE WHEN avg_pm2_5 > 60 THEN 1 ELSE 0 END)
+        / NULLIF(COUNT(avg_pm2_5), 0),
+    2)
+         AS pct_days_pm25_above_cpcb,
+        
+    ROUND(
+        100.0 * SUM(CASE WHEN avg_pm2_5 > 15 THEN 1 ELSE 0 END)
+        / NULLIF(COUNT(avg_pm2_5), 0),
+    2)
+         AS pct_days_pm25_above_who,
+        
+    ROUND(
+        100.0 * SUM(CASE WHEN avg_no2 > 80 THEN 1 ELSE 0 END)
+        / NULLIF(COUNT(avg_no2), 0),
+    2)
+         AS pct_days_no2_above_cpcb,
+
+        COUNT(DISTINCT city)                            AS cities_monitored,
+        COUNT(*)                                        AS total_records
+
+    FROM `india_aqi`.`gold_gold`.`fct_pollution_daily`
+    WHERE state IS NOT NULL
+      AND data_source = 'archive_1987_2015'
+    GROUP BY year, state, india_region, data_source
+
+),
+
+with_yoy AS (
+
+    SELECT
+        curr.*,
+
+        
+    ROUND(
+        100.0 * (curr.avg_rspm - prev.avg_rspm)
+        / NULLIF(prev.avg_rspm, 0),
+    2)
+ AS rspm_yoy_pct,
+        
+    ROUND(
+        100.0 * (curr.avg_no2 - prev.avg_no2)
+        / NULLIF(prev.avg_no2, 0),
+    2)
+ AS no2_yoy_pct,
+        
+    ROUND(
+        100.0 * (curr.avg_so2 - prev.avg_so2)
+        / NULLIF(prev.avg_so2, 0),
+    2)
+ AS so2_yoy_pct,
+        
+    ROUND(
+        100.0 * (curr.avg_pm2_5 - prev.avg_pm2_5)
+        / NULLIF(prev.avg_pm2_5, 0),
+    2)
+ AS pm25_yoy_pct,
+        
+    ROUND(
+        100.0 * (curr.avg_aqi - prev.avg_aqi)
+        / NULLIF(prev.avg_aqi, 0),
+    2)
+ AS aqi_yoy_pct,
+
+        CASE
+            WHEN 
+    ROUND(
+        100.0 * (curr.avg_aqi - prev.avg_aqi)
+        / NULLIF(prev.avg_aqi, 0),
+    2)
+ < -5 THEN 'Improving'
+            WHEN 
+    ROUND(
+        100.0 * (curr.avg_aqi - prev.avg_aqi)
+        / NULLIF(prev.avg_aqi, 0),
+    2)
+ >  5 THEN 'Worsening'
+            ELSE 'Stable'
+        END                                                  AS trend_direction
+
+    FROM base curr
+    LEFT JOIN base prev
+           ON curr.state = prev.state
+          AND curr.year  = prev.year + 1
+
+)
+
+SELECT * FROM with_yoy
+ORDER BY year, state
+  
+[0m16:56:59.660277 [debug] [Thread-5 (]: On model.india_aqi_pipeline.goal2_city_pollutant_rank: /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "node_id": "model.india_aqi_pipeline.goal2_city_pollutant_rank"} */
+
+  
+    
+        create or replace table `india_aqi`.`gold_gold`.`goal2_city_pollutant_rank`
+      
+      
+    using delta
+  
+      
+      
+      
+      
+      
+      
+      
+      as
+      -- goal2_city_pollutant_rank.sql
+-- Goal 2: Rank every city by pollution per year.
+-- Answers: Which city is most polluted? Which improved most year-on-year?
+
+
+
+WITH city_annual AS (
+
+    SELECT
+        year,
+        city,
+        state,
+        india_region,
+        data_source,
+
+        ROUND(AVG(avg_so2),    2)                       AS avg_so2,
+        ROUND(AVG(avg_no2),    2)                       AS avg_no2,
+        ROUND(AVG(avg_rspm),   2)                       AS avg_rspm,
+        ROUND(AVG(avg_pm2_5),  2)                       AS avg_pm2_5,
+        ROUND(AVG(avg_pm10),   2)                       AS avg_pm10,
+        ROUND(AVG(aqi_derived),2)                       AS avg_aqi,
+        ROUND(MAX(aqi_derived),2)                       AS peak_aqi,
+
+        SUM(CASE WHEN aqi_bucket = 'Good'         THEN 1 ELSE 0 END) AS days_good,
+        SUM(CASE WHEN aqi_bucket = 'Satisfactory' THEN 1 ELSE 0 END) AS days_satisfactory,
+        SUM(CASE WHEN aqi_bucket = 'Moderate'     THEN 1 ELSE 0 END) AS days_moderate,
+        SUM(CASE WHEN aqi_bucket = 'Poor'         THEN 1 ELSE 0 END) AS days_poor,
+        SUM(CASE WHEN aqi_bucket = 'Very Poor'    THEN 1 ELSE 0 END) AS days_very_poor,
+        SUM(CASE WHEN aqi_bucket = 'Severe'       THEN 1 ELSE 0 END) AS days_severe,
+        COUNT(*)                                        AS total_days
+
+    FROM `india_aqi`.`gold_gold`.`fct_pollution_daily`
+    WHERE city IS NOT NULL
+      -- Exclude city_day: synthetic data (zero nulls, flat values ~250)
+      -- causes random rank rotation across Delhi/Kolkata/Bangalore each year.
+      -- Archive (1987-2015) has real sensor variance across 304 cities.
+      AND data_source = 'archive_1987_2015'
+    GROUP BY year, city, state, india_region, data_source
+
+),
+
+ranked AS (
+
+    SELECT
+        *,
+
+        -- National rank: 1 = most polluted city that year
+        RANK() OVER (PARTITION BY year ORDER BY avg_aqi DESC NULLS LAST)
+                                                        AS national_aqi_rank,
+
+        -- Regional rank
+        RANK() OVER (PARTITION BY year, india_region ORDER BY avg_aqi DESC NULLS LAST)
+                                                        AS regional_aqi_rank,
+
+        -- Per-pollutant ranks
+        RANK() OVER (PARTITION BY year ORDER BY avg_rspm  DESC NULLS LAST) AS rspm_rank,
+        RANK() OVER (PARTITION BY year ORDER BY avg_no2   DESC NULLS LAST) AS no2_rank,
+        RANK() OVER (PARTITION BY year ORDER BY avg_so2   DESC NULLS LAST) AS so2_rank,
+        RANK() OVER (PARTITION BY year ORDER BY avg_pm2_5 DESC NULLS LAST) AS pm25_rank,
+
+        ROUND(100.0 * (days_poor + days_very_poor + days_severe) / NULLIF(total_days,0), 2)
+                                                        AS pct_days_bad_air,
+        ROUND(100.0 * (days_good + days_satisfactory)             / NULLIF(total_days,0), 2)
+                                                        AS pct_days_good_air
+
+    FROM city_annual
+
+)
+
+SELECT
+    curr.*,
+    
+    ROUND(
+        100.0 * (curr.avg_aqi - prev.avg_aqi)
+        / NULLIF(prev.avg_aqi, 0),
+    2)
+    AS aqi_yoy_change_pct,
+    curr.avg_aqi - prev.avg_aqi                         AS aqi_yoy_change_abs,
+
+    CASE
+        WHEN (curr.avg_aqi - prev.avg_aqi) < -10 THEN 'Significantly Improved'
+        WHEN (curr.avg_aqi - prev.avg_aqi) < -3  THEN 'Slightly Improved'
+        WHEN (curr.avg_aqi - prev.avg_aqi) >  10 THEN 'Significantly Worsened'
+        WHEN (curr.avg_aqi - prev.avg_aqi) >  3  THEN 'Slightly Worsened'
+        ELSE 'Stable'
+    END                                                 AS year_trend
+
+FROM ranked curr
+LEFT JOIN ranked prev
+       ON curr.city = prev.city
+      AND curr.year = prev.year + 1
+ORDER BY curr.year DESC, curr.national_aqi_rank
+  
+[0m16:56:59.692709 [debug] [Thread-6 (]: On model.india_aqi_pipeline.goal2_area_type_comparison: /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "node_id": "model.india_aqi_pipeline.goal2_area_type_comparison"} */
+
+  
+    
+        create or replace table `india_aqi`.`gold_gold`.`goal2_area_type_comparison`
+      
+      
+    using delta
+  
+      
+      
+      
+      
+      
+      
+      
+      as
+      -- goal2_area_type_comparison.sql
+-- Goal 2: Industrial vs Residential vs Sensitive area pollution gap.
+-- Only archive has area_type — this is unique to the CPCB historical data.
+
+
+
+WITH area_annual AS (
+
+    SELECT
+        year, state, india_region, area_type,
+
+        ROUND(AVG(avg_so2),    2)                       AS avg_so2,
+        ROUND(AVG(avg_no2),    2)                       AS avg_no2,
+        ROUND(AVG(avg_rspm),   2)                       AS avg_rspm,
+        ROUND(AVG(aqi_derived),2)                       AS avg_aqi,
+        COUNT(DISTINCT city)                            AS city_count
+
+    FROM `india_aqi`.`gold_gold`.`fct_pollution_daily`
+    WHERE area_type IS NOT NULL
+      AND area_type != 'Unknown'
+      AND state IS NOT NULL
+    GROUP BY year, state, india_region, area_type
+
+),
+
+pivoted AS (
+
+    SELECT
+        year, state, india_region,
+
+        MAX(CASE WHEN area_type='Industrial'  THEN avg_aqi  END) AS industrial_aqi,
+        MAX(CASE WHEN area_type='Residential' THEN avg_aqi  END) AS residential_aqi,
+        MAX(CASE WHEN area_type='Sensitive'   THEN avg_aqi  END) AS sensitive_aqi,
+
+        MAX(CASE WHEN area_type='Industrial'  THEN avg_rspm END) AS industrial_rspm,
+        MAX(CASE WHEN area_type='Residential' THEN avg_rspm END) AS residential_rspm,
+
+        MAX(CASE WHEN area_type='Industrial'  THEN avg_no2  END) AS industrial_no2,
+        MAX(CASE WHEN area_type='Residential' THEN avg_no2  END) AS residential_no2
+
+    FROM area_annual
+    GROUP BY year, state, india_region
+
+)
+
+SELECT
+    *,
+    ROUND(industrial_aqi  - residential_aqi, 2)        AS industrial_vs_residential_gap,
+    ROUND(sensitive_aqi   - residential_aqi, 2)        AS sensitive_vs_residential_gap,
+    CASE
+        WHEN (industrial_aqi - residential_aqi) > 50 THEN 'Industrial zone major concern'
+        WHEN (industrial_aqi - residential_aqi) > 20 THEN 'Industrial zone moderate concern'
+        ELSE 'Low gap'
+    END                                                AS industrial_risk_label
+FROM pivoted
+ORDER BY year DESC, state
+  
+[0m16:56:59.721003 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m16:56:59.724540 [debug] [Thread-5 (]: Opening a new connection, currently in state init
+[0m16:56:59.727073 [debug] [Thread-6 (]: Opening a new connection, currently in state init
+[0m16:57:01.509542 [debug] [Thread-5 (]: Databricks adapter: Connection(session-id=01f16588-7713-155f-9e2b-8191088bad70) - Created
+[0m16:57:01.551295 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f16588-7717-1fdc-bd18-4ceb96902b20) - Created
+[0m16:57:01.627070 [debug] [Thread-4 (]: Databricks adapter: Connection(session-id=01f16588-7721-11ab-adc4-31071085bd24) - Created
+[0m16:57:01.829793 [debug] [Thread-6 (]: Databricks adapter: Connection(session-id=01f16588-7744-1901-83b1-497c617e2fc1) - Created
+[0m16:57:14.598943 [debug] [Thread-6 (]: SQL status: OK in 14.870 seconds
+[0m16:57:14.601071 [debug] [Thread-6 (]: Databricks adapter: Cursor(session-id=01f16588-7744-1901-83b1-497c617e2fc1, command-id=01f16588-7777-1429-aa63-9a3aec3b5e52) - Closing
+[0m16:57:14.967572 [debug] [Thread-6 (]: Applying tags to relation None
+[0m16:57:14.975737 [debug] [Thread-6 (]: On model.india_aqi_pipeline.goal2_area_type_comparison: Close
+[0m16:57:14.977726 [debug] [Thread-6 (]: Databricks adapter: Connection(session-id=01f16588-7744-1901-83b1-497c617e2fc1) - Closing
+[0m16:57:15.291300 [debug] [Thread-6 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277B87E7B50>]}
+[0m16:57:15.296414 [info ] [Thread-6 (]: 5 of 10 OK created sql table model gold_gold.goal2_area_type_comparison ........ [[32mOK[0m in 15.91s]
+[0m16:57:15.302979 [debug] [Thread-6 (]: Finished running node model.india_aqi_pipeline.goal2_area_type_comparison
+[0m16:57:15.392802 [debug] [Thread-4 (]: SQL status: OK in 15.740 seconds
+[0m16:57:15.396434 [debug] [Thread-6 (]: Began running node model.india_aqi_pipeline.goal2_most_polluted_cities
+[0m16:57:15.403476 [debug] [Thread-3 (]: SQL status: OK in 15.680 seconds
+[0m16:57:15.410024 [debug] [Thread-4 (]: Databricks adapter: Cursor(session-id=01f16588-7721-11ab-adc4-31071085bd24, command-id=01f16588-7754-17b1-9766-14b800949758) - Closing
+[0m16:57:15.419170 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f16588-7717-1fdc-bd18-4ceb96902b20, command-id=01f16588-7749-1370-8d73-e51436a3a332) - Closing
+[0m16:57:15.413029 [info ] [Thread-6 (]: 7 of 10 START sql table model gold_gold.goal2_most_polluted_cities ............. [RUN]
+[0m16:57:15.427384 [debug] [Thread-6 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.goal2_most_polluted_cities) - Creating connection
+[0m16:57:15.431893 [debug] [Thread-6 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.goal2_most_polluted_cities'
+[0m16:57:15.435454 [debug] [Thread-6 (]: Began compiling node model.india_aqi_pipeline.goal2_most_polluted_cities
+[0m16:57:15.461305 [debug] [Thread-6 (]: Writing injected SQL for node "model.india_aqi_pipeline.goal2_most_polluted_cities"
+[0m16:57:15.471369 [debug] [Thread-6 (]: Began executing node model.india_aqi_pipeline.goal2_most_polluted_cities
+[0m16:57:15.485696 [debug] [Thread-6 (]: MATERIALIZING TABLE
+[0m16:57:15.492791 [debug] [Thread-6 (]: Writing runtime sql for node "model.india_aqi_pipeline.goal2_most_polluted_cities"
+[0m16:57:15.499728 [debug] [Thread-6 (]: Using databricks connection "model.india_aqi_pipeline.goal2_most_polluted_cities"
+[0m16:57:15.503740 [debug] [Thread-6 (]: On model.india_aqi_pipeline.goal2_most_polluted_cities: /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "node_id": "model.india_aqi_pipeline.goal2_most_polluted_cities"} */
+
+  
+    
+        create or replace table `india_aqi`.`gold_gold`.`goal2_most_polluted_cities`
+      
+      
+    using delta
+  
+      
+      
+      
+      
+      
+      
+      
+      as
+      -- goal2_most_polluted_cities.sql
+-- Goal 2: Top 10 most and least polluted cities per decade.
+
+
+
+WITH decade_avg AS (
+
+    SELECT
+        CASE
+            WHEN year BETWEEN 1987 AND 1999 THEN '1987-1999'
+            WHEN year BETWEEN 2000 AND 2009 THEN '2000-2009'
+            WHEN year BETWEEN 2010 AND 2019 THEN '2010-2019'
+            ELSE '2020-present'
+        END                                             AS decade,
+
+        city, state, india_region,
+
+        ROUND(AVG(avg_rspm),    2)                      AS avg_rspm,
+        ROUND(AVG(avg_pm2_5),   2)                      AS avg_pm2_5,
+        ROUND(AVG(avg_no2),     2)                      AS avg_no2,
+        ROUND(AVG(avg_so2),     2)                      AS avg_so2,
+        ROUND(AVG(aqi_derived), 2)                      AS avg_aqi,
+        COUNT(DISTINCT year)                            AS years_of_data
+
+    FROM `india_aqi`.`gold_gold`.`fct_pollution_daily`
+    WHERE city IS NOT NULL
+      AND data_source = 'archive_1987_2015'
+    GROUP BY decade, city, state, india_region
+
+),
+
+ranked AS (
+
+    SELECT
+        *,
+        RANK() OVER (PARTITION BY decade ORDER BY avg_aqi DESC NULLS LAST) AS dirty_rank,
+        RANK() OVER (PARTITION BY decade ORDER BY avg_aqi ASC  NULLS LAST) AS clean_rank
+    FROM decade_avg
+
+)
+
+SELECT * FROM ranked
+WHERE dirty_rank <= 10 OR clean_rank <= 10
+ORDER BY decade, dirty_rank
+  
+[0m16:57:15.506278 [debug] [Thread-6 (]: Opening a new connection, currently in state init
+[0m16:57:15.816451 [debug] [Thread-3 (]: Applying tags to relation None
+[0m16:57:15.821323 [debug] [Thread-4 (]: Applying tags to relation None
+[0m16:57:15.829378 [debug] [Thread-3 (]: On model.india_aqi_pipeline.goal1_state_aqi_annual: Close
+[0m16:57:15.860168 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f16588-7717-1fdc-bd18-4ceb96902b20) - Closing
+[0m16:57:16.508408 [debug] [Thread-4 (]: On model.india_aqi_pipeline.goal1_city_aqi_monthly: Close
+[0m16:57:16.517567 [debug] [Thread-4 (]: Databricks adapter: Connection(session-id=01f16588-7721-11ab-adc4-31071085bd24) - Closing
+[0m16:57:16.858899 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277B9B67090>]}
+[0m16:57:16.859895 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277B9B67610>]}
+[0m16:57:16.869008 [info ] [Thread-3 (]: 4 of 10 OK created sql table model gold_gold.goal1_state_aqi_annual ............ [[32mOK[0m in 17.49s]
+[0m16:57:16.874568 [info ] [Thread-4 (]: 3 of 10 OK created sql table model gold_gold.goal1_city_aqi_monthly ............ [[32mOK[0m in 17.50s]
+[0m16:57:16.877584 [debug] [Thread-3 (]: Finished running node model.india_aqi_pipeline.goal1_state_aqi_annual
+[0m16:57:16.880618 [debug] [Thread-4 (]: Finished running node model.india_aqi_pipeline.goal1_city_aqi_monthly
+[0m16:57:16.885652 [debug] [Thread-3 (]: Began running node model.india_aqi_pipeline.goal2_state_comparison
+[0m16:57:16.889923 [debug] [Thread-4 (]: Began running node model.india_aqi_pipeline.goal3_seasonal_pattern
+[0m16:57:16.908696 [info ] [Thread-3 (]: 8 of 10 START sql table model gold_gold.goal2_state_comparison ................. [RUN]
+[0m16:57:16.920277 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.goal2_state_comparison) - Creating connection
+[0m16:57:16.912226 [info ] [Thread-4 (]: 9 of 10 START sql table model gold_gold.goal3_seasonal_pattern ................. [RUN]
+[0m16:57:16.953511 [debug] [Thread-3 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.goal2_state_comparison'
+[0m16:57:16.959243 [debug] [Thread-4 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.goal3_seasonal_pattern) - Creating connection
+[0m16:57:16.962812 [debug] [Thread-3 (]: Began compiling node model.india_aqi_pipeline.goal2_state_comparison
+[0m16:57:16.970922 [debug] [Thread-4 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.goal3_seasonal_pattern'
+[0m16:57:16.990558 [debug] [Thread-3 (]: Writing injected SQL for node "model.india_aqi_pipeline.goal2_state_comparison"
+[0m16:57:16.995562 [debug] [Thread-4 (]: Began compiling node model.india_aqi_pipeline.goal3_seasonal_pattern
+[0m16:57:17.020224 [debug] [Thread-4 (]: Writing injected SQL for node "model.india_aqi_pipeline.goal3_seasonal_pattern"
+[0m16:57:17.025266 [debug] [Thread-3 (]: Began executing node model.india_aqi_pipeline.goal2_state_comparison
+[0m16:57:17.050895 [debug] [Thread-3 (]: MATERIALIZING TABLE
+[0m16:57:17.059501 [debug] [Thread-3 (]: Writing runtime sql for node "model.india_aqi_pipeline.goal2_state_comparison"
+[0m16:57:17.062504 [debug] [Thread-4 (]: Began executing node model.india_aqi_pipeline.goal3_seasonal_pattern
+[0m16:57:17.077689 [debug] [Thread-4 (]: MATERIALIZING TABLE
+[0m16:57:17.080209 [debug] [Thread-3 (]: Using databricks connection "model.india_aqi_pipeline.goal2_state_comparison"
+[0m16:57:17.107506 [debug] [Thread-4 (]: Writing runtime sql for node "model.india_aqi_pipeline.goal3_seasonal_pattern"
+[0m16:57:17.110030 [debug] [Thread-3 (]: On model.india_aqi_pipeline.goal2_state_comparison: /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "node_id": "model.india_aqi_pipeline.goal2_state_comparison"} */
+
+  
+    
+        create or replace table `india_aqi`.`gold_gold`.`goal2_state_comparison`
+      
+      
+    using delta
+  
+      
+      
+      
+      
+      
+      
+      
+      as
+      -- goal2_state_comparison.sql
+-- Goal 2: State-level pollution heatmap data.
+-- Answers: Which state is worst nationally? 5-year rolling trend.
+
+
+
+WITH state_annual AS (
+
+    SELECT
+        year, state, india_region, data_source,
+
+        ROUND(AVG(avg_rspm),    2)                      AS avg_rspm,
+        ROUND(AVG(avg_no2),     2)                      AS avg_no2,
+        ROUND(AVG(avg_so2),     2)                      AS avg_so2,
+        ROUND(AVG(avg_pm2_5),   2)                      AS avg_pm2_5,
+        ROUND(AVG(aqi_derived), 2)                      AS avg_aqi,
+        ROUND(MAX(aqi_derived), 2)                      AS peak_aqi,
+
+        
+    ROUND(
+        100.0 * SUM(CASE WHEN avg_rspm > 100 THEN 1 ELSE 0 END)
+        / NULLIF(COUNT(avg_rspm), 0),
+    2)
+         AS pct_days_rspm_above_cpcb,
+        
+    ROUND(
+        100.0 * SUM(CASE WHEN avg_pm2_5 > 15 THEN 1 ELSE 0 END)
+        / NULLIF(COUNT(avg_pm2_5), 0),
+    2)
+         AS pct_days_pm25_above_who,
+
+        COUNT(DISTINCT city)                            AS cities_monitored
+
+    FROM `india_aqi`.`gold_gold`.`fct_pollution_daily`
+    WHERE state IS NOT NULL
+      AND data_source = 'archive_1987_2015'
+    GROUP BY year, state, india_region, data_source
+
+)
+
+SELECT
+    *,
+
+    -- 5-year rolling average — smooths out single bad years
+    ROUND(AVG(avg_aqi) OVER (
+        PARTITION BY state
+        ORDER BY year
+        ROWS BETWEEN 4 PRECEDING AND CURRENT ROW
+    ), 2)                                               AS aqi_5yr_rolling,
+
+    -- National rank: 1 = most polluted state that year
+    RANK() OVER (PARTITION BY year ORDER BY avg_aqi DESC NULLS LAST)
+                                                        AS national_rank
+
+FROM state_annual
+ORDER BY year DESC, national_rank
+  
+[0m16:57:17.114569 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m16:57:17.116577 [debug] [Thread-4 (]: Using databricks connection "model.india_aqi_pipeline.goal3_seasonal_pattern"
+[0m16:57:17.120131 [debug] [Thread-4 (]: On model.india_aqi_pipeline.goal3_seasonal_pattern: /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "node_id": "model.india_aqi_pipeline.goal3_seasonal_pattern"} */
+
+  
+    
+        create or replace table `india_aqi`.`gold_gold`.`goal3_seasonal_pattern`
+      
+      
+    using delta
+  
+      
+      
+      
+      
+      
+      
+      
+      as
+      -- goal3_seasonal_pattern.sql
+-- Goal 3: Winter vs Summer vs Monsoon per city, per year.
+-- IMPORTANT: seasonal signal comes from archive rspm (real data).
+-- city_day PM2.5 is flat ~250 across all seasons = synthetic, not used.
+-- Answers: How much worse is Winter? Does Monsoon clean the air?
+
+
+
+WITH seasonal_avg AS (
+
+    SELECT
+        city,
+        state,
+        india_region,
+        season,
+        year,
+
+        ROUND(AVG(avg_rspm),    2)                      AS avg_rspm,
+        ROUND(AVG(avg_pm2_5),   2)                      AS avg_pm2_5,
+        ROUND(AVG(avg_no2),     2)                      AS avg_no2,
+        ROUND(AVG(avg_so2),     2)                      AS avg_so2,
+        ROUND(AVG(aqi_derived), 2)                      AS avg_aqi,
+        COUNT(*)                                        AS days_count
+
+    FROM `india_aqi`.`gold_gold`.`fct_pollution_daily`
+    WHERE city IS NOT NULL
+      AND season != 'Unknown'
+      AND data_source = 'archive_1987_2015'             -- real seasonal data only
+    GROUP BY city, state, india_region, season, year
+
+),
+
+-- Pivot the 3 seasons into columns — one row per city per year
+pivoted AS (
+
+    SELECT
+        city,
+        state,
+        india_region,
+        year,
+
+        MAX(CASE WHEN season = 'Winter'  THEN avg_aqi  END) AS winter_avg_aqi,
+        MAX(CASE WHEN season = 'Summer'  THEN avg_aqi  END) AS summer_avg_aqi,
+        MAX(CASE WHEN season = 'Monsoon' THEN avg_aqi  END) AS monsoon_avg_aqi,
+
+        MAX(CASE WHEN season = 'Winter'  THEN avg_rspm END) AS winter_avg_rspm,
+        MAX(CASE WHEN season = 'Summer'  THEN avg_rspm END) AS summer_avg_rspm,
+        MAX(CASE WHEN season = 'Monsoon' THEN avg_rspm END) AS monsoon_avg_rspm,
+
+        MAX(CASE WHEN season = 'Winter'  THEN avg_no2  END) AS winter_avg_no2,
+        MAX(CASE WHEN season = 'Monsoon' THEN avg_no2  END) AS monsoon_avg_no2,
+
+        MAX(CASE WHEN season = 'Winter'  THEN days_count END) AS winter_days,
+        MAX(CASE WHEN season = 'Monsoon' THEN days_count END) AS monsoon_days
+
+    FROM seasonal_avg
+    GROUP BY city, state, india_region, year
+
+)
+
+SELECT
+    *,
+
+    -- How many times worse is winter vs monsoon?
+    ROUND(winter_avg_aqi / NULLIF(monsoon_avg_aqi, 0), 2)  AS winter_monsoon_ratio,
+
+    -- % improvement monsoon brings over winter
+    ROUND(
+        100.0 * (winter_avg_aqi - monsoon_avg_aqi)
+        / NULLIF(winter_avg_aqi, 0),
+    2)                                                      AS monsoon_cleaning_pct,
+
+    -- Is Summer worse or better than Monsoon? (dust storms vs rain)
+    ROUND(summer_avg_aqi / NULLIF(monsoon_avg_aqi, 0), 2)  AS summer_monsoon_ratio,
+
+    -- Classify how seasonal this city is
+    CASE
+        WHEN (winter_avg_aqi / NULLIF(monsoon_avg_aqi, 0)) > 2.0
+             THEN 'High seasonal swing'
+        WHEN (winter_avg_aqi / NULLIF(monsoon_avg_aqi, 0)) > 1.3
+             THEN 'Moderate seasonal swing'
+        ELSE 'Low seasonal swing'
+    END                                                     AS seasonal_sensitivity
+
+FROM pivoted
+ORDER BY city, year
+  
+[0m16:57:17.123642 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m16:57:17.178616 [debug] [Thread-6 (]: Databricks adapter: Connection(session-id=01f16588-805b-1eb1-af38-6f236b098bb9) - Created
+[0m16:57:18.608290 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f16588-8144-102b-9aab-4fd5c3c76336) - Created
+[0m16:57:18.933385 [debug] [Thread-4 (]: Databricks adapter: Connection(session-id=01f16588-816c-118a-abee-8d8c6769754f) - Created
+[0m16:57:20.321141 [debug] [Thread-5 (]: SQL status: OK in 20.600 seconds
+[0m16:57:20.323663 [debug] [Thread-5 (]: Databricks adapter: Cursor(session-id=01f16588-7713-155f-9e2b-8191088bad70, command-id=01f16588-7741-1c66-8f71-13966d8c13ec) - Closing
+[0m16:57:20.873592 [debug] [Thread-5 (]: Applying tags to relation None
+[0m16:57:20.876589 [debug] [Thread-5 (]: On model.india_aqi_pipeline.goal2_city_pollutant_rank: Close
+[0m16:57:20.877589 [debug] [Thread-5 (]: Databricks adapter: Connection(session-id=01f16588-7713-155f-9e2b-8191088bad70) - Closing
+[0m16:57:21.187511 [debug] [Thread-5 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277B9F91B90>]}
+[0m16:57:21.191045 [info ] [Thread-5 (]: 6 of 10 OK created sql table model gold_gold.goal2_city_pollutant_rank ......... [[32mOK[0m in 21.80s]
+[0m16:57:21.192558 [debug] [Thread-5 (]: Finished running node model.india_aqi_pipeline.goal2_city_pollutant_rank
+[0m16:57:21.194575 [debug] [Thread-5 (]: Began running node model.india_aqi_pipeline.goal5_who_health_impact
+[0m16:57:21.195571 [info ] [Thread-5 (]: 10 of 10 START sql table model gold_gold.goal5_who_health_impact ............... [RUN]
+[0m16:57:21.197576 [debug] [Thread-5 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.goal5_who_health_impact) - Creating connection
+[0m16:57:21.198579 [debug] [Thread-5 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.goal5_who_health_impact'
+[0m16:57:21.199105 [debug] [Thread-5 (]: Began compiling node model.india_aqi_pipeline.goal5_who_health_impact
+[0m16:57:21.210819 [debug] [Thread-5 (]: Writing injected SQL for node "model.india_aqi_pipeline.goal5_who_health_impact"
+[0m16:57:21.217345 [debug] [Thread-5 (]: Began executing node model.india_aqi_pipeline.goal5_who_health_impact
+[0m16:57:21.223943 [debug] [Thread-5 (]: MATERIALIZING TABLE
+[0m16:57:21.226536 [debug] [Thread-5 (]: Writing runtime sql for node "model.india_aqi_pipeline.goal5_who_health_impact"
+[0m16:57:21.228994 [debug] [Thread-5 (]: Using databricks connection "model.india_aqi_pipeline.goal5_who_health_impact"
+[0m16:57:21.230389 [debug] [Thread-5 (]: On model.india_aqi_pipeline.goal5_who_health_impact: /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "node_id": "model.india_aqi_pipeline.goal5_who_health_impact"} */
+
+  
+    
+        create or replace table `india_aqi`.`gold_gold`.`goal5_who_health_impact`
+      
+      
+    using delta
+  
+      
+      
+      
+      
+      
+      
+      
+      as
+      -- goal5_who_health_impact.sql
+-- Goal 5: Days above WHO and CPCB safe limits per city per year.
+-- No external data needed — derived from pollutant values + who_thresholds seed.
+-- Answers: How many days/year does Delhi exceed WHO PM2.5 safe limit?
+-- Which state has the highest % of "Unhealthy" days?
+
+
+
+WITH daily AS (
+
+    SELECT
+        year,
+        city,
+        state,
+        india_region,
+        data_source,
+        season,
+        aqi_bucket,
+        who_health_risk,
+        avg_pm2_5,
+        avg_rspm,
+        avg_no2,
+        avg_so2,
+        pollution_date
+
+    FROM `india_aqi`.`gold_gold`.`fct_pollution_daily`
+    WHERE city IS NOT NULL
+
+),
+
+-- Pull WHO and CPCB limits from seed file
+-- Using hardcoded values here matches seed data and avoids complex joins
+city_year_health AS (
+
+    SELECT
+        year,
+        city,
+        state,
+        india_region,
+        data_source,
+        COUNT(*)                                        AS total_days,
+
+        -- ── AQI bucket day counts ──
+        SUM(CASE WHEN aqi_bucket = 'Good'         THEN 1 ELSE 0 END) AS days_good,
+        SUM(CASE WHEN aqi_bucket = 'Satisfactory' THEN 1 ELSE 0 END) AS days_satisfactory,
+        SUM(CASE WHEN aqi_bucket = 'Moderate'     THEN 1 ELSE 0 END) AS days_moderate,
+        SUM(CASE WHEN aqi_bucket = 'Poor'         THEN 1 ELSE 0 END) AS days_poor,
+        SUM(CASE WHEN aqi_bucket = 'Very Poor'    THEN 1 ELSE 0 END) AS days_very_poor,
+        SUM(CASE WHEN aqi_bucket = 'Severe'       THEN 1 ELSE 0 END) AS days_severe,
+
+        -- ── WHO PM2.5 limits (µg/m³) ──
+        -- WHO 24hr limit = 15 µg/m³
+        -- WHO annual limit = 5 µg/m³
+        SUM(CASE WHEN avg_pm2_5 > 15  THEN 1 ELSE 0 END) AS days_pm25_above_who_24hr,
+        SUM(CASE WHEN avg_pm2_5 > 60  THEN 1 ELSE 0 END) AS days_pm25_above_cpcb_24hr,
+        ROUND(AVG(avg_pm2_5), 2)                          AS annual_avg_pm2_5,
+
+        -- ── CPCB RSPM (PM10 proxy) limits ──
+        -- CPCB 24hr = 100 µg/m³
+        -- WHO 24hr  = 45 µg/m³
+        SUM(CASE WHEN avg_rspm > 45  THEN 1 ELSE 0 END) AS days_rspm_above_who,
+        SUM(CASE WHEN avg_rspm > 100 THEN 1 ELSE 0 END) AS days_rspm_above_cpcb,
+        ROUND(AVG(avg_rspm), 2)                          AS annual_avg_rspm,
+
+        -- ── NO2 limits ──
+        -- WHO annual = 10 µg/m³  (very strict)
+        -- CPCB 24hr  = 80 µg/m³
+        SUM(CASE WHEN avg_no2 > 10 THEN 1 ELSE 0 END)  AS days_no2_above_who,
+        SUM(CASE WHEN avg_no2 > 80 THEN 1 ELSE 0 END)  AS days_no2_above_cpcb,
+        ROUND(AVG(avg_no2), 2)                          AS annual_avg_no2,
+
+        -- ── WHO health risk day counts ──
+        SUM(CASE WHEN who_health_risk = 'Safe'      THEN 1 ELSE 0 END) AS days_safe,
+        SUM(CASE WHEN who_health_risk = 'Moderate'  THEN 1 ELSE 0 END) AS days_moderate_risk,
+        SUM(CASE WHEN who_health_risk = 'Unhealthy' THEN 1 ELSE 0 END) AS days_unhealthy
+
+    FROM daily
+    GROUP BY year, city, state, india_region, data_source
+
+),
+
+deduped AS (
+
+    SELECT *
+    FROM (
+
+        SELECT
+            *,
+            ROW_NUMBER() OVER (
+                PARTITION BY city, year
+                ORDER BY
+                    CASE
+                        WHEN data_source = 'city_day_2015_2024' THEN 1
+                        ELSE 2
+                    END
+            ) AS rn
+
+        FROM city_year_health
+
+    ) x
+
+    WHERE rn = 1
+
+)
+
+SELECT
+    *,
+
+    -- ── % calculations ──
+    ROUND(100.0 * days_pm25_above_who_24hr / NULLIF(total_days, 0), 1)
+                                            AS pct_days_pm25_above_who,
+    ROUND(100.0 * days_rspm_above_cpcb     / NULLIF(total_days, 0), 1)
+                                            AS pct_days_rspm_above_cpcb,
+    ROUND(100.0 * days_no2_above_who       / NULLIF(total_days, 0), 1)
+                                            AS pct_days_no2_above_who,
+    ROUND(100.0 * days_unhealthy           / NULLIF(total_days, 0), 1)
+                                            AS pct_days_unhealthy,
+    ROUND(100.0 * (days_poor + days_very_poor + days_severe) / NULLIF(total_days, 0), 1)
+                                            AS pct_days_bad_aqi,
+    ROUND(100.0 * (days_good + days_satisfactory) / NULLIF(total_days, 0), 1)
+                                            AS pct_days_good_aqi,
+
+    -- ── Overall health risk grade for the year ──
+    CASE
+        WHEN ROUND(100.0 * days_unhealthy / NULLIF(total_days,0), 1) > 50
+             THEN 'Critical — majority of year unhealthy'
+        WHEN ROUND(100.0 * days_unhealthy / NULLIF(total_days,0), 1) > 25
+             THEN 'Severe — quarter of year unhealthy'
+        WHEN ROUND(100.0 * days_unhealthy / NULLIF(total_days,0), 1) > 10
+             THEN 'Concerning — occasional unhealthy days'
+        ELSE 'Manageable'
+    END                                     AS annual_health_grade
+
+
+FROM deduped
+ORDER BY year DESC, pct_days_unhealthy DESC
+  
+[0m16:57:21.232403 [debug] [Thread-5 (]: Opening a new connection, currently in state init
+[0m16:57:22.453550 [debug] [Thread-5 (]: Databricks adapter: Connection(session-id=01f16588-838f-1861-84f7-ec293b8d6332) - Created
+[0m16:57:25.639479 [debug] [Thread-6 (]: SQL status: OK in 10.130 seconds
+[0m16:57:25.644521 [debug] [Thread-6 (]: Databricks adapter: Cursor(session-id=01f16588-805b-1eb1-af38-6f236b098bb9, command-id=01f16588-8098-192e-8225-9a24de644472) - Closing
+[0m16:57:26.203010 [debug] [Thread-6 (]: Applying tags to relation None
+[0m16:57:26.206541 [debug] [Thread-6 (]: On model.india_aqi_pipeline.goal2_most_polluted_cities: Close
+[0m16:57:26.207545 [debug] [Thread-6 (]: Databricks adapter: Connection(session-id=01f16588-805b-1eb1-af38-6f236b098bb9) - Closing
+[0m16:57:26.527275 [debug] [Thread-6 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027799934150>]}
+[0m16:57:26.529801 [info ] [Thread-6 (]: 7 of 10 OK created sql table model gold_gold.goal2_most_polluted_cities ........ [[32mOK[0m in 11.10s]
+[0m16:57:26.531797 [debug] [Thread-6 (]: Finished running node model.india_aqi_pipeline.goal2_most_polluted_cities
+[0m16:57:28.455762 [debug] [Thread-3 (]: SQL status: OK in 11.340 seconds
+[0m16:57:28.458766 [debug] [Thread-3 (]: Databricks adapter: Cursor(session-id=01f16588-8144-102b-9aab-4fd5c3c76336, command-id=01f16588-8172-1692-ba2f-34a159a404ed) - Closing
+[0m16:57:28.640020 [debug] [Thread-4 (]: SQL status: OK in 11.520 seconds
+[0m16:57:28.642537 [debug] [Thread-4 (]: Databricks adapter: Cursor(session-id=01f16588-816c-118a-abee-8d8c6769754f, command-id=01f16588-81a5-1b8b-8111-7fb732b0ca5d) - Closing
+[0m16:57:28.813936 [debug] [Thread-3 (]: Applying tags to relation None
+[0m16:57:28.817473 [debug] [Thread-3 (]: On model.india_aqi_pipeline.goal2_state_comparison: Close
+[0m16:57:28.818981 [debug] [Thread-3 (]: Databricks adapter: Connection(session-id=01f16588-8144-102b-9aab-4fd5c3c76336) - Closing
+[0m16:57:29.020590 [debug] [Thread-4 (]: Applying tags to relation None
+[0m16:57:29.156634 [debug] [Thread-4 (]: On model.india_aqi_pipeline.goal3_seasonal_pattern: Close
+[0m16:57:29.157637 [debug] [Thread-4 (]: Databricks adapter: Connection(session-id=01f16588-816c-118a-abee-8d8c6769754f) - Closing
+[0m16:57:29.500447 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277B9B91FD0>]}
+[0m16:57:29.501865 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277B9FA0C90>]}
+[0m16:57:29.503284 [info ] [Thread-3 (]: 8 of 10 OK created sql table model gold_gold.goal2_state_comparison ............ [[32mOK[0m in 12.58s]
+[0m16:57:29.506311 [info ] [Thread-4 (]: 9 of 10 OK created sql table model gold_gold.goal3_seasonal_pattern ............ [[32mOK[0m in 12.54s]
+[0m16:57:29.507722 [debug] [Thread-3 (]: Finished running node model.india_aqi_pipeline.goal2_state_comparison
+[0m16:57:29.508730 [debug] [Thread-4 (]: Finished running node model.india_aqi_pipeline.goal3_seasonal_pattern
+[0m16:57:33.107494 [debug] [Thread-5 (]: SQL status: OK in 11.870 seconds
+[0m16:57:33.110016 [debug] [Thread-5 (]: Databricks adapter: Cursor(session-id=01f16588-838f-1861-84f7-ec293b8d6332, command-id=01f16588-83be-19ba-9cbd-ba63d177c345) - Closing
+[0m16:57:33.452573 [debug] [Thread-5 (]: Applying tags to relation None
+[0m16:57:33.455514 [debug] [Thread-5 (]: On model.india_aqi_pipeline.goal5_who_health_impact: Close
+[0m16:57:33.456538 [debug] [Thread-5 (]: Databricks adapter: Connection(session-id=01f16588-838f-1861-84f7-ec293b8d6332) - Closing
+[0m16:57:33.790698 [debug] [Thread-5 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '7cb0f370-4aeb-464d-aeed-7f91e63ab192', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000277B9F2ECD0>]}
+[0m16:57:33.791610 [info ] [Thread-5 (]: 10 of 10 OK created sql table model gold_gold.goal5_who_health_impact .......... [[32mOK[0m in 12.59s]
+[0m16:57:33.793619 [debug] [Thread-5 (]: Finished running node model.india_aqi_pipeline.goal5_who_health_impact
+[0m16:57:33.796620 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=master) - Creating connection
+[0m16:57:33.796620 [debug] [MainThread]: Acquiring new databricks connection 'master'
+[0m16:57:33.797621 [info ] [MainThread]: 
+[0m16:57:33.806679 [info ] [MainThread]: Finished running 10 table models in 0 hours 1 minutes and 32.71 seconds (92.71s).
+[0m16:57:33.811201 [debug] [MainThread]: Command end result
+[0m16:57:33.888440 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\MANASADEVI J\Downloads\clean_india_aqi_dbt\clean_dbt\target\manifest.json
+[0m16:57:33.895451 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\MANASADEVI J\Downloads\clean_india_aqi_dbt\clean_dbt\target\semantic_manifest.json
+[0m16:57:33.909909 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\MANASADEVI J\Downloads\clean_india_aqi_dbt\clean_dbt\target\run_results.json
+[0m16:57:33.909909 [info ] [MainThread]: 
+[0m16:57:33.913424 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m16:57:33.916422 [info ] [MainThread]: 
+[0m16:57:33.919961 [info ] [MainThread]: Done. PASS=10 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=10
+[0m16:57:33.923481 [debug] [MainThread]: Command `dbt run` succeeded at 16:57:33.923481 after 124.77 seconds
+[0m16:57:33.927478 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027793BF5C90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027799A0C710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027793E51250>]}
+[0m16:57:33.929997 [debug] [MainThread]: Flushing usage events
+[0m16:57:35.726422 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:58:37.330173 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B48711F10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B4871EDD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B49763950>]}
+
+
+============================== 16:58:37.339083 | c01c80a6-257d-42b3-be7d-7d901b1bff91 ==============================
+[0m16:58:37.339083 [info ] [MainThread]: Running with dbt=1.11.6
+[0m16:58:37.340103 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\MANASADEVI J\\Downloads\\clean_india_aqi_dbt\\clean_dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt docs generate', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\MANASADEVI J\\Downloads\\clean_india_aqi_dbt\\clean_dbt\\logs'}
+[0m16:58:39.032628 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m16:58:39.033853 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m16:58:39.035365 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m16:58:42.386282 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c01c80a6-257d-42b3-be7d-7d901b1bff91', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B66252A90>]}
+[0m16:58:42.513599 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c01c80a6-257d-42b3-be7d-7d901b1bff91', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B4AF639D0>]}
+[0m16:58:42.515597 [info ] [MainThread]: Registered adapter: databricks=1.11.6
+[0m16:58:43.245739 [warn ] [MainThread]: [[33mWARNING[0m]: Use managed Iceberg tables when table_format is iceberg. When this flag is disabled, UniForm is used instead.
+You may opt into the new behavior sooner by setting `flags.use_managed_iceberg` to `True` in `dbt_project.yml`.
+Visit https://docs.getdbt.com/reference/global-configs/behavior-changes for more information.
+[0m16:58:43.246741 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'BehaviorChangeEvent', 'label': 'c01c80a6-257d-42b3-be7d-7d901b1bff91', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B664FD850>]}
+[0m16:58:43.275754 [debug] [MainThread]: checksum: ec27062d18352e9cfca161c166fcc73d2201661a23a3cf3c89196a27f32cfcb8, vars: {}, profile: , target: , version: 1.11.6
+[0m16:58:43.540220 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m16:58:43.541220 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m16:58:43.542728 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m16:58:43.543760 [warn ] [MainThread]: [[33mWARNING[0m]: Enable concurrent execution of microbatch incremental batches. When enabled, dbt will run microbatch batches in parallel threads instead of sequentially. The microbatch strategy itself requires dbt-core 1.9+; this flag controls whether batches run concurrently.
+You may opt into the new behavior sooner by setting `flags.use_concurrent_microbatch` to `True` in `dbt_project.yml`.
+Visit https://docs.getdbt.com/reference/global-configs/behavior-changes for more information.
+[0m16:58:43.543760 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'BehaviorChangeEvent', 'label': 'c01c80a6-257d-42b3-be7d-7d901b1bff91', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B67627B50>]}
+[0m16:58:43.617689 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c01c80a6-257d-42b3-be7d-7d901b1bff91', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B67665150>]}
+[0m16:58:43.648480 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c01c80a6-257d-42b3-be7d-7d901b1bff91', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B676A6C50>]}
+[0m16:58:43.648998 [info ] [MainThread]: Found 10 models, 1 seed, 3 sources, 736 macros
+[0m16:58:43.650005 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c01c80a6-257d-42b3-be7d-7d901b1bff91', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B675BE250>]}
+[0m16:58:43.652596 [info ] [MainThread]: 
+[0m16:58:43.653703 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m16:58:43.654617 [info ] [MainThread]: 
+[0m16:58:43.656611 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=master) - Creating connection
+[0m16:58:43.657614 [debug] [MainThread]: Acquiring new databricks connection 'master'
+[0m16:58:43.678939 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=list_india_aqi_gold) - Creating connection
+[0m16:58:43.680962 [debug] [ThreadPool]: Acquiring new databricks connection 'list_india_aqi_gold'
+[0m16:58:43.680962 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=list_india_aqi_gold_gold) - Creating connection
+[0m16:58:43.712658 [debug] [ThreadPool]: Using databricks connection "list_india_aqi_gold"
+[0m16:58:43.713672 [debug] [ThreadPool]: Acquiring new databricks connection 'list_india_aqi_gold_gold'
+[0m16:58:43.714675 [debug] [ThreadPool]: On list_india_aqi_gold: /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "connection_name": "list_india_aqi_gold"} */
+
+    
+SELECT
+  table_name,
+  if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+  lower(data_source_format) AS file_format,
+  table_owner,
+  if(
+    table_type IN (
+      'EXTERNAL',
+      'MANAGED',
+      'MANAGED_SHALLOW_CLONE',
+      'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+  ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'india_aqi' 
+  AND table_schema = 'gold'
+
+  
+[0m16:58:43.718747 [debug] [ThreadPool]: Using databricks connection "list_india_aqi_gold_gold"
+[0m16:58:43.719760 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:58:43.722876 [debug] [ThreadPool]: On list_india_aqi_gold_gold: /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "connection_name": "list_india_aqi_gold_gold"} */
+
+    
+SELECT
+  table_name,
+  if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+  lower(data_source_format) AS file_format,
+  table_owner,
+  if(
+    table_type IN (
+      'EXTERNAL',
+      'MANAGED',
+      'MANAGED_SHALLOW_CLONE',
+      'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+  ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'india_aqi' 
+  AND table_schema = 'gold_gold'
+
+  
+[0m16:58:43.725412 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:58:45.078736 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f16588-b4cd-1326-9c00-a9c7a3271786) - Created
+[0m16:58:45.079244 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f16588-b4cd-107b-bc26-6c339e36a6b3) - Created
+[0m16:58:45.974593 [debug] [ThreadPool]: SQL status: OK in 2.250 seconds
+[0m16:58:45.975591 [debug] [ThreadPool]: SQL status: OK in 2.250 seconds
+[0m16:58:46.006523 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f16588-b4cd-107b-bc26-6c339e36a6b3, command-id=01f16588-b4fd-11b5-a28b-8802585ee279) - Closing
+[0m16:58:46.010050 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f16588-b4cd-1326-9c00-a9c7a3271786, command-id=01f16588-b4fc-1725-afdb-5899e3512a2c) - Closing
+[0m16:58:46.012575 [debug] [ThreadPool]: On list_india_aqi_gold_gold: Close
+[0m16:58:46.014594 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f16588-b4cd-107b-bc26-6c339e36a6b3) - Closing
+[0m16:58:46.345626 [debug] [ThreadPool]: On list_india_aqi_gold: Close
+[0m16:58:46.351136 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f16588-b4cd-1326-9c00-a9c7a3271786) - Closing
+[0m16:58:46.681190 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c01c80a6-257d-42b3-be7d-7d901b1bff91', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B49747090>]}
+[0m16:58:46.706449 [debug] [Thread-2 (]: Began running node model.india_aqi_pipeline.dim_date
+[0m16:58:46.707529 [debug] [Thread-3 (]: Began running node seed.india_aqi_pipeline.who_thresholds
+[0m16:58:46.709952 [debug] [Thread-2 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.dim_date) - Creating connection
+[0m16:58:46.710943 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=seed.india_aqi_pipeline.who_thresholds) - Creating connection
+[0m16:58:46.713497 [debug] [Thread-2 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.dim_date'
+[0m16:58:46.715492 [debug] [Thread-3 (]: Acquiring new databricks connection 'seed.india_aqi_pipeline.who_thresholds'
+[0m16:58:46.716523 [debug] [Thread-2 (]: Began compiling node model.india_aqi_pipeline.dim_date
+[0m16:58:46.717578 [debug] [Thread-3 (]: Began compiling node seed.india_aqi_pipeline.who_thresholds
+[0m16:58:46.733710 [debug] [Thread-2 (]: Writing injected SQL for node "model.india_aqi_pipeline.dim_date"
+[0m16:58:46.741285 [debug] [Thread-3 (]: Began executing node seed.india_aqi_pipeline.who_thresholds
+[0m16:58:46.745333 [debug] [Thread-3 (]: Finished running node seed.india_aqi_pipeline.who_thresholds
+[0m16:58:46.747346 [debug] [Thread-2 (]: Began executing node model.india_aqi_pipeline.dim_date
+[0m16:58:46.748880 [debug] [Thread-2 (]: Finished running node model.india_aqi_pipeline.dim_date
+[0m16:58:46.749885 [debug] [Thread-5 (]: Began running node model.india_aqi_pipeline.fct_pollution_daily
+[0m16:58:46.751629 [debug] [Thread-5 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.fct_pollution_daily) - Creating connection
+[0m16:58:46.752648 [debug] [Thread-5 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.fct_pollution_daily'
+[0m16:58:46.753643 [debug] [Thread-5 (]: Began compiling node model.india_aqi_pipeline.fct_pollution_daily
+[0m16:58:46.764692 [debug] [Thread-5 (]: Writing injected SQL for node "model.india_aqi_pipeline.fct_pollution_daily"
+[0m16:58:46.766688 [debug] [Thread-5 (]: Began executing node model.india_aqi_pipeline.fct_pollution_daily
+[0m16:58:46.767701 [debug] [Thread-5 (]: Finished running node model.india_aqi_pipeline.fct_pollution_daily
+[0m16:58:46.769983 [debug] [Thread-3 (]: Began running node model.india_aqi_pipeline.goal1_city_aqi_monthly
+[0m16:58:46.769983 [debug] [Thread-2 (]: Began running node model.india_aqi_pipeline.goal1_state_aqi_annual
+[0m16:58:46.771050 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.goal1_city_aqi_monthly) - Creating connection
+[0m16:58:46.772560 [debug] [Thread-4 (]: Began running node model.india_aqi_pipeline.goal2_area_type_comparison
+[0m16:58:46.773593 [debug] [Thread-5 (]: Began running node model.india_aqi_pipeline.goal2_city_pollutant_rank
+[0m16:58:46.774580 [debug] [Thread-2 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.goal1_state_aqi_annual) - Creating connection
+[0m16:58:46.775571 [debug] [Thread-3 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.goal1_city_aqi_monthly'
+[0m16:58:46.777583 [debug] [Thread-4 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.goal2_area_type_comparison) - Creating connection
+[0m16:58:46.778584 [debug] [Thread-5 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.goal2_city_pollutant_rank) - Creating connection
+[0m16:58:46.778584 [debug] [Thread-2 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.goal1_state_aqi_annual'
+[0m16:58:46.780136 [debug] [Thread-3 (]: Began compiling node model.india_aqi_pipeline.goal1_city_aqi_monthly
+[0m16:58:46.781166 [debug] [Thread-4 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.goal2_area_type_comparison'
+[0m16:58:46.781166 [debug] [Thread-5 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.goal2_city_pollutant_rank'
+[0m16:58:46.781166 [debug] [Thread-2 (]: Began compiling node model.india_aqi_pipeline.goal1_state_aqi_annual
+[0m16:58:46.790112 [debug] [Thread-3 (]: Writing injected SQL for node "model.india_aqi_pipeline.goal1_city_aqi_monthly"
+[0m16:58:46.790112 [debug] [Thread-4 (]: Began compiling node model.india_aqi_pipeline.goal2_area_type_comparison
+[0m16:58:46.791113 [debug] [Thread-5 (]: Began compiling node model.india_aqi_pipeline.goal2_city_pollutant_rank
+[0m16:58:46.799355 [debug] [Thread-2 (]: Writing injected SQL for node "model.india_aqi_pipeline.goal1_state_aqi_annual"
+[0m16:58:46.805362 [debug] [Thread-4 (]: Writing injected SQL for node "model.india_aqi_pipeline.goal2_area_type_comparison"
+[0m16:58:46.806356 [debug] [Thread-3 (]: Began executing node model.india_aqi_pipeline.goal1_city_aqi_monthly
+[0m16:58:46.813416 [debug] [Thread-5 (]: Writing injected SQL for node "model.india_aqi_pipeline.goal2_city_pollutant_rank"
+[0m16:58:46.816417 [debug] [Thread-3 (]: Finished running node model.india_aqi_pipeline.goal1_city_aqi_monthly
+[0m16:58:46.817418 [debug] [Thread-2 (]: Began executing node model.india_aqi_pipeline.goal1_state_aqi_annual
+[0m16:58:46.818371 [debug] [Thread-4 (]: Began executing node model.india_aqi_pipeline.goal2_area_type_comparison
+[0m16:58:46.819626 [debug] [Thread-3 (]: Began running node model.india_aqi_pipeline.goal2_most_polluted_cities
+[0m16:58:46.820625 [debug] [Thread-5 (]: Began executing node model.india_aqi_pipeline.goal2_city_pollutant_rank
+[0m16:58:46.820625 [debug] [Thread-2 (]: Finished running node model.india_aqi_pipeline.goal1_state_aqi_annual
+[0m16:58:46.823311 [debug] [Thread-4 (]: Finished running node model.india_aqi_pipeline.goal2_area_type_comparison
+[0m16:58:46.823311 [debug] [Thread-3 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.goal2_most_polluted_cities) - Creating connection
+[0m16:58:46.824329 [debug] [Thread-5 (]: Finished running node model.india_aqi_pipeline.goal2_city_pollutant_rank
+[0m16:58:46.825325 [debug] [Thread-2 (]: Began running node model.india_aqi_pipeline.goal2_state_comparison
+[0m16:58:46.826325 [debug] [Thread-4 (]: Began running node model.india_aqi_pipeline.goal3_seasonal_pattern
+[0m16:58:46.827646 [debug] [Thread-3 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.goal2_most_polluted_cities'
+[0m16:58:46.828668 [debug] [Thread-5 (]: Began running node model.india_aqi_pipeline.goal5_who_health_impact
+[0m16:58:46.829678 [debug] [Thread-2 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.goal2_state_comparison) - Creating connection
+[0m16:58:46.830678 [debug] [Thread-4 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.goal3_seasonal_pattern) - Creating connection
+[0m16:58:46.831678 [debug] [Thread-3 (]: Began compiling node model.india_aqi_pipeline.goal2_most_polluted_cities
+[0m16:58:46.832679 [debug] [Thread-5 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=model.india_aqi_pipeline.goal5_who_health_impact) - Creating connection
+[0m16:58:46.832679 [debug] [Thread-2 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.goal2_state_comparison'
+[0m16:58:46.833689 [debug] [Thread-4 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.goal3_seasonal_pattern'
+[0m16:58:46.838731 [debug] [Thread-3 (]: Writing injected SQL for node "model.india_aqi_pipeline.goal2_most_polluted_cities"
+[0m16:58:46.839741 [debug] [Thread-5 (]: Acquiring new databricks connection 'model.india_aqi_pipeline.goal5_who_health_impact'
+[0m16:58:46.839741 [debug] [Thread-2 (]: Began compiling node model.india_aqi_pipeline.goal2_state_comparison
+[0m16:58:46.840742 [debug] [Thread-4 (]: Began compiling node model.india_aqi_pipeline.goal3_seasonal_pattern
+[0m16:58:46.842759 [debug] [Thread-5 (]: Began compiling node model.india_aqi_pipeline.goal5_who_health_impact
+[0m16:58:46.849911 [debug] [Thread-2 (]: Writing injected SQL for node "model.india_aqi_pipeline.goal2_state_comparison"
+[0m16:58:46.850930 [debug] [Thread-3 (]: Began executing node model.india_aqi_pipeline.goal2_most_polluted_cities
+[0m16:58:46.862589 [debug] [Thread-4 (]: Writing injected SQL for node "model.india_aqi_pipeline.goal3_seasonal_pattern"
+[0m16:58:46.867612 [debug] [Thread-5 (]: Writing injected SQL for node "model.india_aqi_pipeline.goal5_who_health_impact"
+[0m16:58:46.869750 [debug] [Thread-3 (]: Finished running node model.india_aqi_pipeline.goal2_most_polluted_cities
+[0m16:58:46.870751 [debug] [Thread-2 (]: Began executing node model.india_aqi_pipeline.goal2_state_comparison
+[0m16:58:46.873241 [debug] [Thread-4 (]: Began executing node model.india_aqi_pipeline.goal3_seasonal_pattern
+[0m16:58:46.874253 [debug] [Thread-2 (]: Finished running node model.india_aqi_pipeline.goal2_state_comparison
+[0m16:58:46.875252 [debug] [Thread-5 (]: Began executing node model.india_aqi_pipeline.goal5_who_health_impact
+[0m16:58:46.876610 [debug] [Thread-4 (]: Finished running node model.india_aqi_pipeline.goal3_seasonal_pattern
+[0m16:58:46.879139 [debug] [Thread-5 (]: Finished running node model.india_aqi_pipeline.goal5_who_health_impact
+[0m16:58:46.884669 [debug] [MainThread]: Command end result
+[0m16:58:46.998297 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\MANASADEVI J\Downloads\clean_india_aqi_dbt\clean_dbt\target\manifest.json
+[0m16:58:47.003462 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\MANASADEVI J\Downloads\clean_india_aqi_dbt\clean_dbt\target\semantic_manifest.json
+[0m16:58:47.015304 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\MANASADEVI J\Downloads\clean_india_aqi_dbt\clean_dbt\target\run_results.json
+[0m16:58:55.636444 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=generate_catalog) - Creating connection
+[0m16:58:55.637424 [debug] [MainThread]: Acquiring new databricks connection 'generate_catalog'
+[0m16:58:55.638932 [info ] [MainThread]: Building catalog
+[0m16:58:55.645508 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=('india_aqi', 'gold_gold')) - Creating connection
+[0m16:58:55.646511 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=('india_aqi', 'silver')) - Creating connection
+[0m16:58:55.646511 [debug] [ThreadPool]: Acquiring new databricks connection '('india_aqi', 'gold_gold')'
+[0m16:58:55.648582 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=('india_aqi', 'gold')) - Creating connection
+[0m16:58:55.649593 [debug] [ThreadPool]: Acquiring new databricks connection '('india_aqi', 'silver')'
+[0m16:58:55.662445 [debug] [ThreadPool]: Using databricks connection "('india_aqi', 'gold_gold')"
+[0m16:58:55.665463 [debug] [ThreadPool]: Acquiring new databricks connection '('india_aqi', 'gold')'
+[0m16:58:55.672280 [debug] [ThreadPool]: Using databricks connection "('india_aqi', 'silver')"
+[0m16:58:55.681366 [debug] [ThreadPool]: On ('india_aqi', 'gold_gold'): /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "connection_name": "('india_aqi', 'gold_gold')"} */
+
+    
+SELECT current_catalog()
+
+  
+[0m16:58:55.693965 [debug] [ThreadPool]: Using databricks connection "('india_aqi', 'gold')"
+[0m16:58:55.697554 [debug] [ThreadPool]: On ('india_aqi', 'silver'): /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "connection_name": "('india_aqi', 'silver')"} */
+
+    
+SELECT current_catalog()
+
+  
+[0m16:58:55.698565 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:58:55.699577 [debug] [ThreadPool]: On ('india_aqi', 'gold'): /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "connection_name": "('india_aqi', 'gold')"} */
+
+    
+SELECT current_catalog()
+
+  
+[0m16:58:55.700576 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:58:55.703104 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:58:56.982589 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f16588-bbe0-1235-965d-b387bec0521f) - Created
+[0m16:58:57.004748 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f16588-bbe6-1083-977a-603f30d88ac0) - Created
+[0m16:58:57.012767 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f16588-bbe9-1403-b1d3-c49639051dbf) - Created
+[0m16:58:57.693632 [debug] [ThreadPool]: SQL status: OK in 1.990 seconds
+[0m16:58:57.706844 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f16588-bbe0-1235-965d-b387bec0521f, command-id=01f16588-bc14-1ab3-a679-4ca19e6eadd2) - Closing
+[0m16:58:58.134687 [debug] [ThreadPool]: SQL status: OK in 2.440 seconds
+[0m16:58:58.206242 [debug] [ThreadPool]: SQL status: OK in 2.510 seconds
+[0m16:58:58.194668 [debug] [ThreadPool]: Using databricks connection "('india_aqi', 'gold')"
+[0m16:58:58.244596 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f16588-bbe6-1083-977a-603f30d88ac0, command-id=01f16588-bc19-1c9c-aa7d-0aef472bfc53) - Closing
+[0m16:58:58.261254 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f16588-bbe9-1403-b1d3-c49639051dbf, command-id=01f16588-bc1b-1774-b7ab-b9e0e80165a6) - Closing
+[0m16:58:58.267324 [debug] [ThreadPool]: On ('india_aqi', 'gold'): /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "connection_name": "('india_aqi', 'gold')"} */
+
+    
+SHOW TABLE EXTENDED IN `india_aqi`.`gold` LIKE 'who_thresholds'
+
+  
+[0m16:58:58.352493 [debug] [ThreadPool]: Using databricks connection "('india_aqi', 'gold_gold')"
+[0m16:58:58.347423 [debug] [ThreadPool]: Using databricks connection "('india_aqi', 'silver')"
+[0m16:58:58.367180 [debug] [ThreadPool]: On ('india_aqi', 'gold_gold'): /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "connection_name": "('india_aqi', 'gold_gold')"} */
+
+    
+SHOW TABLE EXTENDED IN `india_aqi`.`gold_gold` LIKE 'goal2_city_pollutant_rank|goal1_state_aqi_annual|goal2_most_polluted_cities|goal5_who_health_impact|goal2_area_type_comparison|goal3_seasonal_pattern|goal2_state_comparison|fct_pollution_daily|goal1_city_aqi_monthly|dim_date'
+
+  
+[0m16:58:58.378651 [debug] [ThreadPool]: On ('india_aqi', 'silver'): /* {"app": "dbt", "dbt_version": "1.11.6", "dbt_databricks_version": "1.11.6", "databricks_sql_connector_version": "4.1.3", "profile_name": "india_aqi_pipeline", "target_name": "dev", "connection_name": "('india_aqi', 'silver')"} */
+
+    
+SHOW TABLE EXTENDED IN `india_aqi`.`silver` LIKE 'clean_realtime_stations|clean_cpcb_archive|clean_city_day'
+
+  
+[0m16:59:00.545741 [debug] [ThreadPool]: SQL status: OK in 2.190 seconds
+[0m16:59:00.559051 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f16588-bbe0-1235-965d-b387bec0521f, command-id=01f16588-bce6-142b-9c25-075e2e749707) - Closing
+[0m16:59:00.579146 [debug] [ThreadPool]: On ('india_aqi', 'gold'): Close
+[0m16:59:00.581277 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f16588-bbe0-1235-965d-b387bec0521f) - Closing
+[0m16:59:00.873763 [debug] [ThreadPool]: SQL status: OK in 2.480 seconds
+[0m16:59:00.884163 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f16588-bbe9-1403-b1d3-c49639051dbf, command-id=01f16588-bcee-1809-817d-eef74a6a85bc) - Closing
+[0m16:59:00.925359 [debug] [ThreadPool]: On ('india_aqi', 'silver'): Close
+[0m16:59:00.927480 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f16588-bbe9-1403-b1d3-c49639051dbf) - Closing
+[0m16:59:01.968961 [debug] [ThreadPool]: SQL status: OK in 3.580 seconds
+[0m16:59:01.981053 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f16588-bbe6-1083-977a-603f30d88ac0, command-id=01f16588-bceb-1d39-b3ba-bbdae371f682) - Closing
+[0m16:59:02.017815 [debug] [ThreadPool]: On ('india_aqi', 'gold_gold'): Close
+[0m16:59:02.020325 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f16588-bbe6-1083-977a-603f30d88ac0) - Closing
+[0m16:59:02.494486 [debug] [MainThread]: Wrote artifact CatalogArtifact to C:\Users\MANASADEVI J\Downloads\clean_india_aqi_dbt\clean_dbt\target\catalog.json
+[0m16:59:02.665813 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\MANASADEVI J\Downloads\clean_india_aqi_dbt\clean_dbt\target\manifest.json
+[0m16:59:02.681548 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\MANASADEVI J\Downloads\clean_india_aqi_dbt\clean_dbt\target\semantic_manifest.json
+[0m16:59:02.683865 [info ] [MainThread]: Catalog written to C:\Users\MANASADEVI J\Downloads\clean_india_aqi_dbt\clean_dbt\target\catalog.json
+[0m16:59:02.690489 [debug] [MainThread]: Command `dbt docs generate` succeeded at 16:59:02.690489 after 25.54 seconds
+[0m16:59:02.698711 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B4732DB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B6627B990>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B41976950>]}
+[0m16:59:02.722571 [debug] [MainThread]: Flushing usage events
+[0m16:59:03.892610 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:59:11.765332 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019F8879ED10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019F87F33F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019F8879DA10>]}
+
+
+============================== 16:59:11.772627 | a289ddf5-a4a6-401b-beac-f93bb8643f7a ==============================
+[0m16:59:11.772627 [info ] [MainThread]: Running with dbt=1.11.6
+[0m16:59:11.774639 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\MANASADEVI J\\Downloads\\clean_india_aqi_dbt\\clean_dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt docs serve', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\MANASADEVI J\\Downloads\\clean_india_aqi_dbt\\clean_dbt\\logs'}
+[0m16:59:13.121199 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m16:59:13.123733 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m16:59:13.124733 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m16:59:14.795496 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'a289ddf5-a4a6-401b-beac-f93bb8643f7a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019FA620C0D0>]}
+[0m16:59:14.927492 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'a289ddf5-a4a6-401b-beac-f93bb8643f7a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019F8AFDE190>]}

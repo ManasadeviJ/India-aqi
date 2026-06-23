@@ -12,11 +12,12 @@ WITH base AS (
         india_region,
         data_source,
 
-        ROUND(AVG(avg_so2),    2)                       AS avg_so2,
-        ROUND(AVG(avg_no2),    2)                       AS avg_no2,
-        ROUND(AVG(avg_rspm),   2)                       AS avg_rspm,
-        ROUND(AVG(avg_pm2_5),  2)                       AS avg_pm2_5,
-        ROUND(AVG(aqi_derived),2)                       AS avg_aqi,
+
+        ROUND({{ safe_avg('avg_so2') }}, 2) AS avg_so2, 
+        ROUND({{ safe_avg('avg_no2') }}, 2) AS avg_no2, 
+        ROUND({{ safe_avg('avg_rspm') }}, 2) AS avg_rspm, 
+        ROUND({{ safe_avg('avg_pm2_5') }}, 2) AS avg_pm2_5, 
+        ROUND({{ safe_avg('aqi_derived') }}, 2) AS avg_aqi,
 
         {{ pct_above_limit('avg_rspm',  100) }}         AS pct_days_rspm_above_cpcb,
         {{ pct_above_limit('avg_rspm',   45) }}         AS pct_days_rspm_above_who,
